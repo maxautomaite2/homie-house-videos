@@ -1,0 +1,585 @@
+{
+ "number": 19,
+ "concept_number": 23,
+ "slug": "homie-fixes-019-timeshare-buyer",
+ "series_label": "HOMIE FIXES #19",
+ "topic": "The timeshare buyer who calls you",
+ "vertical": "timeshare exit",
+ "catchphrase_verb": "GET OUT OF IT",
+ "caption": "Timeshare scams in Mexico alone cost owners almost $40 million in one year. A buyer who wants your money first is not a buyer.",
+ "hashtags": [
+  "#timeshare",
+  "#timeshareexit",
+  "#scamalert",
+  "#homeowner"
+ ],
+ "status": "in_review",
+ "revid_audio_project": "J743HLSji27UibYYC0wN",
+ "set": "https://cdn.revid.ai/ai-gen/Uq6gqP03p.jpg",
+ "sources": [
+  "https://www.ic3.gov/PSA/2023/PSA230302 (FBI IC3 PSA I-030223-PSA, Mar 2 2023: in 2022 IC3 received over 600 complaints with losses of approximately $39.6 million from victims contacted by scammers about timeshares owned in Mexico; scammers ask for an upfront fee; be cautious of uninvited calls about your timeshare). Concept said 'tens of millions a year' for all timeshare scams; the newest hard FBI number is the 2022 Mexico figure, so the script says 'in Mexico alone'.",
+  "https://www.fbi.gov/contact-us/field-offices/newyork/news/fbi-new-york-warns-of-scams-targeting-timeshare-owners (FBI New York, Jan 11 2024: scammers cost timeshare owners millions, upfront fee pattern, be cautious of uninvited calls)"
+ ],
+ "stills_media": {
+  "s1.jpg": "https://cdn.revid.ai/ai-gen/Fu057GiDT.jpg",
+  "s2.jpg": "https://cdn.revid.ai/ai-gen/FFJTzc0Td.jpg",
+  "s3.jpg": "https://cdn.revid.ai/ai-gen/qlnPheRjB.jpg",
+  "s4.jpg": "https://cdn.revid.ai/ai-gen/pAyW-Q8d6.jpg",
+  "s5.jpg": "https://cdn.revid.ai/ai-gen/0Mr_dDP9q.jpg",
+  "s6.jpg": "https://cdn.revid.ai/ai-gen/zLX5IV5ff.jpg",
+  "s7.jpg": "https://cdn.revid.ai/ai-gen/_N2FbRRnQ.jpg",
+  "s8.jpg": "https://cdn.revid.ai/ai-gen/aJyUgeaGf.jpg"
+ },
+ "stills_note": "9 stills generated. First s4 (LYCgte0UR) had a second Homie on the sofa, regenerated once.",
+ "script": "Ring ring! Someone wants to buy Homie's timeshare. For double! Sold!\n\nHe just needs a little closing fee first. Wire sent!\n\nHello? Hello? They hung up.\n\nIn one year, scams on timeshares in Mexico alone cost owners almost forty million dollars, says the F B I.\n\nOne. A stranger calls first, promises a buyer and asks for money upfront? Hang up.\n\nTwo. Call your resort directly. Ask about a deed-back or exit program.\n\nThree. Have a licensed attorney review your contract before you pay or sign anything.\n\nNo more fake buyers.\n\nIf Homie can get out of it, so can you.",
+ "audio_note": "Revid voice render was 43.1 s of voice; audio.m4a is trimmed at 43.6 s and sped up with ffmpeg atempo=1.22 (measured output 36.22 s, so real factor 1.2036), caption times divided by 1.2036",
+ "audio_end": 36.22,
+ "end_card": {
+  "seconds": 2.2,
+  "line1": "SAVE THIS.",
+  "line2": "YOUR HOUSE IS NEXT.",
+  "handle": "@homiethehouseguy"
+ },
+ "captions_stop": 33.83,
+ "cover": {
+  "still": "s3.jpg",
+  "zoom": 1.0,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "shift_down": 380,
+  "lines": [
+   "BUYER CALLED YOU?",
+   "IT'S A SCAM."
+  ]
+ },
+ "shots": [
+  {
+   "still": "s1.jpg",
+   "start": 0.0,
+   "end": 3.06,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "still": "s1.jpg",
+   "start": 3.06,
+   "end": 4.72,
+   "zoom": [
+    1.15,
+    1.24
+   ],
+   "focus": [
+    0.3,
+    0.32
+   ]
+  },
+  {
+   "still": "s2.jpg",
+   "start": 4.72,
+   "end": 7.98,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "still": "s3.jpg",
+   "start": 7.98,
+   "end": 10.77,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.35,
+    0.38
+   ]
+  },
+  {
+   "still": "s4.jpg",
+   "start": 10.77,
+   "end": 13.82,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.35,
+    0.4
+   ]
+  },
+  {
+   "still": "s4.jpg",
+   "start": 13.82,
+   "end": 17.81,
+   "zoom": [
+    1.12,
+    1.2
+   ],
+   "focus": [
+    0.3,
+    0.35
+   ]
+  },
+  {
+   "still": "s5.jpg",
+   "start": 17.81,
+   "end": 23.13,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "still": "s6.jpg",
+   "start": 23.13,
+   "end": 27.75,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "still": "s7.jpg",
+   "start": 27.75,
+   "end": 32.44,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "still": "s5.jpg",
+   "start": 32.44,
+   "end": 33.83,
+   "zoom": [
+    1.12,
+    1.18
+   ],
+   "focus": [
+    0.4,
+    0.35
+   ]
+  },
+  {
+   "still": "s8.jpg",
+   "start": 33.83,
+   "end": 36.22,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.4
+   ]
+  }
+ ],
+ "captions": [
+  [
+   0.07,
+   "Ring ring!"
+  ],
+  [
+   1.0,
+   "Someone wants to"
+  ],
+  [
+   1.69,
+   "buy Homie's timeshare"
+  ],
+  [
+   3.06,
+   "For double!"
+  ],
+  [
+   4.05,
+   "Sold!"
+  ],
+  [
+   4.72,
+   "He just needs a"
+  ],
+  [
+   5.38,
+   "little closing fee"
+  ],
+  [
+   6.25,
+   "first"
+  ],
+  [
+   7.05,
+   "Wire sent!"
+  ],
+  [
+   7.98,
+   "Hello?"
+  ],
+  [
+   8.64,
+   "Hello?"
+  ],
+  [
+   9.57,
+   "They hung up"
+  ],
+  [
+   10.77,
+   "In one year"
+  ],
+  [
+   11.7,
+   "scams on timeshares"
+  ],
+  [
+   12.76,
+   "in Mexico alone"
+  ],
+  [
+   13.82,
+   "cost owners almost"
+  ],
+  [
+   14.95,
+   "forty million dollars"
+  ],
+  [
+   16.35,
+   "says the FBI"
+  ],
+  [
+   17.81,
+   "One"
+  ],
+  [
+   18.41,
+   "A stranger calls"
+  ],
+  [
+   19.21,
+   "first"
+  ],
+  [
+   19.84,
+   "promises a buyer"
+  ],
+  [
+   20.6,
+   "and asks for money"
+  ],
+  [
+   21.4,
+   "upfront?"
+  ],
+  [
+   22.2,
+   "Hang up"
+  ],
+  [
+   23.13,
+   "Two"
+  ],
+  [
+   23.73,
+   "Call your resort"
+  ],
+  [
+   24.59,
+   "directly"
+  ],
+  [
+   25.19,
+   "Ask about a deed-back"
+  ],
+  [
+   26.32,
+   "or exit program"
+  ],
+  [
+   27.75,
+   "Three"
+  ],
+  [
+   28.25,
+   "Have a licensed"
+  ],
+  [
+   28.91,
+   "attorney review"
+  ],
+  [
+   29.71,
+   "your contract before"
+  ],
+  [
+   30.71,
+   "you pay or sign"
+  ],
+  [
+   31.64,
+   "anything"
+  ],
+  [
+   32.44,
+   "No more fake buyers"
+  ],
+  [
+   33.83,
+   "If Homie can get"
+  ],
+  [
+   34.5,
+   "out of it"
+  ],
+  [
+   35.09,
+   "so can you"
+  ]
+ ],
+ "overlays": [
+  {
+   "type": "hook",
+   "start": 0.2,
+   "end": 3.06,
+   "lines": [
+    "TIMESHARE BUYER?",
+    "DON'T DO THIS."
+   ],
+   "y": 1250
+  },
+  {
+   "type": "tag",
+   "start": 3.06,
+   "end": 4.05,
+   "text": "FOR DOUBLE!",
+   "color": "yellow",
+   "x": 760,
+   "y": 420,
+   "rot": -4
+  },
+  {
+   "type": "stamp",
+   "start": 4.05,
+   "end": 4.72,
+   "text": "SOLD!",
+   "color": "teal",
+   "x": 740,
+   "y": 460
+  },
+  {
+   "type": "tag",
+   "start": 5.38,
+   "end": 7.98,
+   "text": "\"CLOSING FEE\"",
+   "color": "orange",
+   "x": 760,
+   "y": 380,
+   "rot": -4
+  },
+  {
+   "type": "tag",
+   "start": 7.05,
+   "end": 7.98,
+   "text": "WIRE SENT!",
+   "color": "yellow",
+   "x": 780,
+   "y": 520,
+   "rot": 3
+  },
+  {
+   "type": "tag",
+   "start": 7.98,
+   "end": 9.57,
+   "text": "HELLO?",
+   "color": "cream",
+   "x": 800,
+   "y": 480,
+   "rot": -5
+  },
+  {
+   "type": "impact",
+   "at": 9.57,
+   "dur": 1.2,
+   "text": "CLICK!",
+   "x": 780,
+   "y": 460
+  },
+  {
+   "type": "counter",
+   "start": 10.82,
+   "end": 17.81,
+   "value": 39.6,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "M",
+   "color": "red",
+   "icon": "coin",
+   "count_secs": 1.6,
+   "labels": [
+    [
+     10.77,
+     "LOST IN ONE YEAR"
+    ],
+    [
+     11.7,
+     "TIMESHARES IN MEXICO"
+    ],
+    [
+     13.82,
+     "600+ COMPLAINTS"
+    ],
+    [
+     16.35,
+     "SOURCE: FBI IC3, 2022"
+    ]
+   ],
+   "y": 1230
+  },
+  {
+   "type": "step",
+   "start": 17.81,
+   "end": 23.13,
+   "n": 1,
+   "text": "Upfront fee? Hang up",
+   "y": 1230,
+   "from": "left"
+  },
+  {
+   "type": "tag",
+   "start": 18.41,
+   "end": 23.13,
+   "text": "CALLS YOU FIRST",
+   "color": "yellow",
+   "x": 760,
+   "y": 330,
+   "rot": -4
+  },
+  {
+   "type": "tag",
+   "start": 19.84,
+   "end": 23.13,
+   "text": "PROMISES A BUYER",
+   "color": "yellow",
+   "x": 760,
+   "y": 450,
+   "rot": 3
+  },
+  {
+   "type": "tag",
+   "start": 20.6,
+   "end": 23.13,
+   "text": "WANTS MONEY FIRST",
+   "color": "orange",
+   "x": 760,
+   "y": 570,
+   "rot": -3
+  },
+  {
+   "type": "step",
+   "start": 23.13,
+   "end": 27.75,
+   "n": 2,
+   "text": "Call your resort directly",
+   "y": 330,
+   "from": "right"
+  },
+  {
+   "type": "tag",
+   "start": 25.19,
+   "end": 27.75,
+   "text": "DEED-BACK?",
+   "color": "yellow",
+   "x": 830,
+   "y": 1150,
+   "rot": -4
+  },
+  {
+   "type": "tag",
+   "start": 26.32,
+   "end": 27.75,
+   "text": "EXIT PROGRAM?",
+   "color": "yellow",
+   "x": 830,
+   "y": 1280,
+   "rot": 3
+  },
+  {
+   "type": "step",
+   "start": 27.75,
+   "end": 32.44,
+   "n": 3,
+   "text": "Get a lawyer to review it",
+   "y": 1230,
+   "from": "left"
+  },
+  {
+   "type": "tag",
+   "start": 28.25,
+   "end": 32.44,
+   "text": "LICENSED ATTORNEY",
+   "color": "yellow",
+   "x": 740,
+   "y": 330,
+   "rot": -4
+  },
+  {
+   "type": "tag",
+   "start": 30.71,
+   "end": 32.44,
+   "text": "BEFORE YOU PAY OR SIGN",
+   "color": "orange",
+   "x": 600,
+   "y": 450,
+   "rot": 3
+  },
+  {
+   "type": "check",
+   "start": 32.44,
+   "end": 33.83,
+   "text": "SCAM BLOCKED",
+   "y": 1230
+  },
+  {
+   "type": "catchphrase",
+   "start": 33.83,
+   "end": 36.22,
+   "verb": "GET OUT OF IT",
+   "y": 1250
+  }
+ ],
+ "uploads": {
+  "video_url": "https://cdn.revid.ai/uploads/api/4JOD0vqFpw1oiwjCIcku/1795968149484-7xe4qhhf-homie-fixes-019-timeshare-buyer.mp4",
+  "cover_url": "https://cdn.revid.ai/uploads/api/4JOD0vqFpw1oiwjCIcku/1795968150346-e096krr1-homie-fixes-019-cover.jpg"
+ },
+ "review_ts": "1795968175.015189",
+ "credits": {
+  "before": 1825,
+  "after": 1739,
+  "used": 86
+ }
+}

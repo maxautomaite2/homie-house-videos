@@ -463,7 +463,7 @@
    "title": "The Timeshare Buyer Who Calls You",
    "vertical": "timeshare exit",
    "verb": "GET OUT OF IT",
-   "status": "approved",
+   "status": "in_review",
    "scheduled_for": "2026-11-29",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1795435551.398429",
@@ -474,7 +474,9 @@
     "Ask your resort directly about a deed-back or exit program",
     "Have your contract reviewed by a licensed attorney before you pay or sign anything"
    ],
-   "note": "Weekly concepts posted 2026-11-23; stat to be fact-checked before production"
+   "note": "Weekly concepts posted 2026-11-23; stat to be fact-checked before production; stat fact-checked 2026-11-29: newest FBI figure is IC3 2022, $39.6M from 600+ complaints for timeshares in Mexico, script says 'in Mexico alone'",
+   "episode": "episodes/019-timeshare-buyer",
+   "review_ts": "1795968175.015189"
   },
   {
    "number": 24,
