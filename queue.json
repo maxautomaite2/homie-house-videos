@@ -471,7 +471,7 @@
    "title": "The Timeshare Buyer Who Calls You",
    "vertical": "timeshare exit",
    "verb": "GET OUT OF IT",
-   "status": "in_review",
+   "status": "posted",
    "scheduled_for": "2026-11-29",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1795435551.398429",
@@ -482,9 +482,14 @@
     "Ask your resort directly about a deed-back or exit program",
     "Have your contract reviewed by a licensed attorney before you pay or sign anything"
    ],
-   "note": "Weekly concepts posted 2026-11-23; stat to be fact-checked before production; stat fact-checked 2026-11-29: newest FBI figure is IC3 2022, $39.6M from 600+ complaints for timeshares in Mexico, script says 'in Mexico alone'",
+   "note": "Weekly concepts posted 2026-11-23; stat to be fact-checked before production; stat fact-checked 2026-11-29: newest FBI figure is IC3 2022, $39.6M from 600+ complaints for timeshares in Mexico, script says 'in Mexico alone'; Aaron approved in the review thread 2026-11-30 7:29am ET. Published by the publish-approved run 2026-11-30 1:39pm ET to Instagram, TikTok and YouTube Shorts",
    "episode": "episodes/019-timeshare-buyer",
-   "review_ts": "1795968175.015189"
+   "review_ts": "1795968175.015189",
+   "episode_number": 19,
+   "publish_content_id": "d92c72d5-959e-4056-a616-3c2345532189",
+   "instagram_post_id": "18147231160592384",
+   "youtube_url": "https://www.youtube.com/watch?v=u4aB7J60hnU",
+   "tiktok_post_id": "7714035174614322450"
   },
   {
    "number": 24,
@@ -502,12 +507,13 @@
     "Track deliveries, ask a neighbor to grab them or require a signature on big orders",
     "Add a doorbell camera or a porch lockbox, and report any theft to the seller and carrier"
    ],
-   "note": "Weekly concepts posted 2026-11-23; stat to be fact-checked before production; stat fact-checked 2026-11-30: Security.org's 24% (2025) was lifetime, not past year; script uses their 2026 figure, 3 in 10 adults, about 80 million. Produced 2026-11-30 and posted for review; publish at the next window after an approve in the review thread",
+   "note": "Weekly concepts posted 2026-11-23; stat to be fact-checked before production; stat fact-checked 2026-11-30: Security.org's 24% (2025) was lifetime, not past year; script uses their 2026 figure, 3 in 10 adults, about 80 million. Produced 2026-11-30 and posted for review; publish at the next window after an approve in the review thread; Aaron approved in the review thread 2026-11-30 11:22am ET. Held on 2026-11-30 because episode 19 was posted that day (one episode per day): publish at the first window on or after 2026-12-01 (or the same day if Max or Aaron reply \"go today\" in the review thread). Hold note posted in the review thread 2026-11-30, do not repeat it",
    "episode": "episodes/020-porch-pirates",
    "episode_number": 20,
    "review_ts": "1796054718.802029",
    "revid_content_id": "uu6tSFDiGB5v91HJ2bzk",
-   "approved_by": "Aaron, Slack reply 'approve' on 2026-11-23"
+   "approved_by": "Aaron, Slack reply 'approve' on 2026-11-23",
+   "publish_not_before": "2026-12-01"
   },
   {
    "number": 25,
