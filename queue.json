@@ -491,18 +491,23 @@
    "title": "Cyber Monday Porch Pirates",
    "vertical": "home security",
    "verb": "HANDLE IT",
-   "status": "approved",
+   "status": "in_review",
    "scheduled_for": "2026-11-30",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1795435551.398429",
    "gag": "Homie builds a booby trap fort of boxes to guard his delivery, gets stuck inside it while the real package walks off",
-   "stat": "About 1 in 4 Americans had a package stolen in the past year (Security.org 2025 survey)",
+   "stat": "3 in 10 American adults (about 80 million people) have had a package stolen (Security.org 2026 Package Theft Report)",
    "fix": [
     "Ship to a locker, pickup point or your work",
     "Track deliveries, ask a neighbor to grab them or require a signature on big orders",
     "Add a doorbell camera or a porch lockbox, and report any theft to the seller and carrier"
    ],
-   "note": "Weekly concepts posted 2026-11-23; stat to be fact-checked before production"
+   "note": "Weekly concepts posted 2026-11-23; stat to be fact-checked before production; stat fact-checked 2026-11-30: Security.org's 24% (2025) was lifetime, not past year; script uses their 2026 figure, 3 in 10 adults, about 80 million. Produced 2026-11-30 and posted for review; publish at the next window after an approve in the review thread",
+   "episode": "episodes/020-porch-pirates",
+   "episode_number": 20,
+   "review_ts": "1796054718.802029",
+   "revid_content_id": "uu6tSFDiGB5v91HJ2bzk",
+   "approved_by": "Aaron, Slack reply 'approve' on 2026-11-23"
   },
   {
    "number": 25,
