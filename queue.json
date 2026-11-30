@@ -1,5 +1,5 @@
 {
- "next_number": 25,
+ "next_number": 30,
  "concepts": [
   {
    "number": 1,
@@ -47,17 +47,19 @@
    "number": 4,
    "title": "Frozen Pipes",
    "verb": "HANDLE IT",
-   "status": "backlog",
+   "status": "proposed",
    "slack_channel": "C0CGK7SHV0S",
-   "slack_thread_ts": "1794433656.729099",
-   "gag": "Homie aims a blowtorch at a frozen pipe under the sink, cabinet starts smoking",
-   "stat": "Uninsulated pipes start freezing around 20 F outside (Building Research Council, U of Illinois)",
+   "slack_thread_ts": "1796040407.485269",
+   "gag": "On the first freezing night Homie wraps the outdoor pipe in his own scarf and cranks the heat to 90, the pipe bursts into a geyser in the basement",
+   "stat": "A 1/8 inch crack in a pipe can spill up to 250 gallons of water a day (Maine Emergency Management Agency)",
    "fix": [
-    "Shut off the main water valve",
-    "Open the faucet so melting water can escape",
-    "Warm with a hair dryer or hot towels, never a flame; burst pipe = call a plumber"
+    "Find your main water shutoff now and make sure it turns",
+    "On freezing nights open the cabinets under sinks on outside walls and let those faucets drip",
+    "Frozen pipe? Open the faucet and warm it with a hair dryer or hot towels, never an open flame; if it bursts, shut off the water, photograph everything and call your insurer"
    ],
-   "note": "Replaced on 2026-11-12 by vertical topics (Max); re-propose only as one of the max 2 fix-it slots"
+   "note": "Replaced on 2026-11-12 by vertical topics (Max); re-propose only as one of the max 2 fix-it slots; Re-proposed from backlog. Weekly concepts posted 2026-11-30; stat to be fact-checked before production",
+   "vertical": "fix-it",
+   "scheduled_for": "2026-12-01"
   },
   {
    "number": 5,
@@ -72,17 +74,19 @@
    "number": 6,
    "title": "Dirty Furnace Filter",
    "verb": "SAVE",
-   "status": "backlog",
+   "status": "proposed",
    "slack_channel": "C0CGK7SHV0S",
-   "slack_thread_ts": "1794433656.729099",
-   "gag": "Homie vacuums the old filter, gets a face full of dust, jams it back in backwards",
-   "stat": "Clogged filter raises heating/cooling energy use 5 to 15 percent (U.S. DOE)",
+   "slack_thread_ts": "1796040407.485269",
+   "gag": "The house is freezing so Homie stuffs a second filter on top of the gray one, the furnace wheezes and blows a dust cloud over him",
+   "stat": "ENERGY STAR says check your filter every month and change it at least every 3 months",
    "fix": [
-    "Find the filter, read the size and arrow",
-    "Slide the new one in, arrow toward the furnace",
-    "Write the date on the frame, swap every 1 to 3 months"
+    "Turn the furnace off at the thermostat",
+    "Slide out the old filter and match the size printed on the edge",
+    "Put the new one in with the arrow pointing toward the furnace, write the date on it, and keep receipts since many home warranties ask for proof of maintenance"
    ],
-   "note": "Replaced on 2026-11-12 by vertical topics (Max); re-propose only as one of the max 2 fix-it slots"
+   "note": "Replaced on 2026-11-12 by vertical topics (Max); re-propose only as one of the max 2 fix-it slots; Re-proposed from backlog. Weekly concepts posted 2026-11-30; stat to be fact-checked before production",
+   "vertical": "fix-it",
+   "scheduled_for": "2026-12-07"
   },
   {
    "number": 7,
@@ -499,6 +503,96 @@
     "Add a doorbell camera or a porch lockbox, and report any theft to the seller and carrier"
    ],
    "note": "Weekly concepts posted 2026-11-23; stat to be fact-checked before production"
+  },
+  {
+   "number": 25,
+   "title": "Water Heater Quits Before the Holiday Guests",
+   "vertical": "home warranty",
+   "verb": "FIGURE IT OUT",
+   "scheduled_for": "2026-12-02",
+   "gag": "Homie promises everyone hot showers, a guest screams from an ice cold shower while Homie runs pots of water up the stairs",
+   "stat": "A tank water heater usually lasts about 10 to 15 years (DOE Energy Saver)",
+   "fix": [
+    "Check the easy stuff: breaker on, or follow the relight label on the tank only; smell gas? get everyone out and call the gas company",
+    "Find the age on the label and read your home warranty or manufacturer warranty for what is covered and the service fee",
+    "Leaking at the base? Shut off its water and power or gas and book a licensed plumber, repair vs replace in writing"
+   ],
+   "status": "proposed",
+   "slack_channel": "C0CGK7SHV0S",
+   "slack_thread_ts": "1796040407.485269",
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production"
+  },
+  {
+   "number": 26,
+   "title": "Christmas Tree Fire: Is It Covered?",
+   "vertical": "home insurance",
+   "verb": "FIGURE IT OUT",
+   "scheduled_for": "2026-12-03",
+   "gag": "Homie 'waters' a crunchy tree with eggnog and plugs six light strands into one outlet, the tree goes up in a flash",
+   "stat": "About 160 home fires a year start with a Christmas tree (NFPA)",
+   "fix": [
+    "Water the tree every day and keep it at least 3 feet from heaters, candles and the fireplace",
+    "Toss lights with frayed cords and turn them off when you leave or go to bed",
+    "Take photos or video of every room and the gifts now and check your policy's personal property limit; after any fire, call your insurer before you throw anything out"
+   ],
+   "status": "proposed",
+   "slack_channel": "C0CGK7SHV0S",
+   "slack_thread_ts": "1796040407.485269",
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production"
+  },
+  {
+   "number": 27,
+   "title": "The 'We Buy Houses' Letter",
+   "vertical": "selling a house (cash offer vs listing)",
+   "verb": "SELL IT",
+   "scheduled_for": "2026-12-04",
+   "gag": "Homie gets a handwritten cash offer in the mailbox and signs it on a napkin on the spot, the napkin blows away along with half his equity",
+   "stat": "Real estate fraud cost Americans about $145 million in one year (FBI IC3 2023 report)",
+   "fix": [
+    "Get every offer in writing with the price, fees and closing costs spelled out",
+    "Compare what you actually keep: that cash offer vs an agent's listing estimate after repairs, commissions and months of payments",
+    "Use a title company or real estate attorney you pick yourself and never send money to a buyer"
+   ],
+   "status": "proposed",
+   "slack_channel": "C0CGK7SHV0S",
+   "slack_thread_ts": "1796040407.485269",
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production"
+  },
+  {
+   "number": 28,
+   "title": "Selling a House With Solar Panels",
+   "vertical": "solar exit",
+   "verb": "GET OUT OF IT",
+   "scheduled_for": "2026-12-05",
+   "gag": "The buyer loves the house until Homie mentions the solar payment, Homie tries to hide the panels under a giant tarp and it slides off the roof",
+   "stat": "Hidden dealer fees can add 30% or more to a solar loan (CFPB 2024 solar financing report)",
+   "fix": [
+    "Find your contract and check if it is a loan, lease or power purchase agreement",
+    "Ask the solar company in writing for the payoff amount and the transfer rules for a buyer",
+    "Have the contract reviewed by a licensed attorney before you list or sign anything"
+   ],
+   "status": "proposed",
+   "slack_channel": "C0CGK7SHV0S",
+   "slack_thread_ts": "1796040407.485269",
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production"
+  },
+  {
+   "number": 29,
+   "title": "The Box at the Curb",
+   "vertical": "home security",
+   "verb": "HANDLE IT",
+   "scheduled_for": "2026-12-06",
+   "gag": "Homie puts the giant empty TV box at the curb with a bow on it and a 'NEW 85 INCH TV' sign, a shady figure takes notes",
+   "stat": "About 6 in 10 burglaries hit homes, not businesses (FBI)",
+   "fix": [
+    "Break down gift and delivery boxes and put them out inside out on pickup day",
+    "Keep gifts out of view of windows and put lights on timers when you are out",
+    "Lock doors and the garage, and photograph serial numbers of new electronics for police and your insurer"
+   ],
+   "status": "proposed",
+   "slack_channel": "C0CGK7SHV0S",
+   "slack_thread_ts": "1796040407.485269",
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production"
   }
  ]
 }
