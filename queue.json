@@ -47,19 +47,24 @@
    "number": 4,
    "title": "Frozen Pipes",
    "verb": "HANDLE IT",
-   "status": "proposed",
+   "status": "in_review",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
    "gag": "On the first freezing night Homie wraps the outdoor pipe in his own scarf and cranks the heat to 90, the pipe bursts into a geyser in the basement",
-   "stat": "A 1/8 inch crack in a pipe can spill up to 250 gallons of water a day (Maine Emergency Management Agency)",
+   "stat": "A 1/8 inch crack in a pipe can release up to 250 gallons of water a day (University of Illinois Extension)",
    "fix": [
     "Find your main water shutoff now and make sure it turns",
     "On freezing nights open the cabinets under sinks on outside walls and let those faucets drip",
     "Frozen pipe? Open the faucet and warm it with a hair dryer or hot towels, never an open flame; if it bursts, shut off the water, photograph everything and call your insurer"
    ],
-   "note": "Replaced on 2026-11-12 by vertical topics (Max); re-propose only as one of the max 2 fix-it slots; Re-proposed from backlog. Weekly concepts posted 2026-11-30; stat to be fact-checked before production",
+   "note": "Replaced on 2026-11-12 by vertical topics (Max); re-propose only as one of the max 2 fix-it slots; Re-proposed from backlog. Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-01 (University of Illinois Extension; Maine EMA page would not load). Produced 2026-12-01 and posted for review; publish at the next window after an approve in the review thread",
    "vertical": "fix-it",
-   "scheduled_for": "2026-12-01"
+   "scheduled_for": "2026-12-01",
+   "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30",
+   "episode": "episodes/021-frozen-pipes",
+   "episode_number": 21,
+   "review_ts": "1796140910.197889",
+   "revid_content_id": "mAwwQsGjjjMNSo5Xm076"
   },
   {
    "number": 5,
@@ -74,7 +79,7 @@
    "number": 6,
    "title": "Dirty Furnace Filter",
    "verb": "SAVE",
-   "status": "proposed",
+   "status": "approved",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
    "gag": "The house is freezing so Homie stuffs a second filter on top of the gray one, the furnace wheezes and blows a dust cloud over him",
@@ -86,7 +91,8 @@
    ],
    "note": "Replaced on 2026-11-12 by vertical topics (Max); re-propose only as one of the max 2 fix-it slots; Re-proposed from backlog. Weekly concepts posted 2026-11-30; stat to be fact-checked before production",
    "vertical": "fix-it",
-   "scheduled_for": "2026-12-07"
+   "scheduled_for": "2026-12-07",
+   "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30"
   },
   {
    "number": 7,
@@ -528,10 +534,11 @@
     "Find the age on the label and read your home warranty or manufacturer warranty for what is covered and the service fee",
     "Leaking at the base? Shut off its water and power or gas and book a licensed plumber, repair vs replace in writing"
    ],
-   "status": "proposed",
+   "status": "approved",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
-   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production"
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production",
+   "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30"
   },
   {
    "number": 26,
@@ -546,10 +553,11 @@
     "Toss lights with frayed cords and turn them off when you leave or go to bed",
     "Take photos or video of every room and the gifts now and check your policy's personal property limit; after any fire, call your insurer before you throw anything out"
    ],
-   "status": "proposed",
+   "status": "approved",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
-   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production"
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production",
+   "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30"
   },
   {
    "number": 27,
@@ -564,10 +572,11 @@
     "Compare what you actually keep: that cash offer vs an agent's listing estimate after repairs, commissions and months of payments",
     "Use a title company or real estate attorney you pick yourself and never send money to a buyer"
    ],
-   "status": "proposed",
+   "status": "approved",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
-   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production"
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production",
+   "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30"
   },
   {
    "number": 28,
@@ -582,10 +591,11 @@
     "Ask the solar company in writing for the payoff amount and the transfer rules for a buyer",
     "Have the contract reviewed by a licensed attorney before you list or sign anything"
    ],
-   "status": "proposed",
+   "status": "approved",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
-   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production"
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production",
+   "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30"
   },
   {
    "number": 29,
@@ -600,10 +610,11 @@
     "Keep gifts out of view of windows and put lights on timers when you are out",
     "Lock doors and the garage, and photograph serial numbers of new electronics for police and your insurer"
    ],
-   "status": "proposed",
+   "status": "approved",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
-   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production"
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production",
+   "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30"
   }
  ]
 }

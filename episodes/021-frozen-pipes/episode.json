@@ -1,0 +1,541 @@
+{
+ "number": 21,
+ "concept_number": 4,
+ "slug": "homie-fixes-021-frozen-pipes",
+ "series_label": "HOMIE FIXES #21",
+ "topic": "Frozen pipes",
+ "vertical": "fix-it",
+ "catchphrase_verb": "HANDLE IT",
+ "caption": "A 1/8 inch crack can spill up to 250 gallons of water a day. A scarf is not the fix.",
+ "hashtags": [
+  "#frozenpipes",
+  "#winterprep",
+  "#homeownertips",
+  "#homeinsurance"
+ ],
+ "status": "in_review",
+ "revid_audio_project": "mAwwQsGjjjMNSo5Xm076",
+ "set": "https://cdn.revid.ai/ai-gen/o_xoi8IW5.jpg",
+ "sources": [
+  "https://extension.illinois.edu/disasters/water-pipes (University of Illinois Extension: 'An eighth-of-an-inch crack in a pipe can release up to 250 gallons of water a day'; also 'Let hot and cold water trickle at night from a faucet on an outside wall', 'Open cabinet doors to allow more heat to get to uninsulated pipes', 'Never try to thaw a pipe with an open flame or torch', 'Make sure you and your family know how to shut off the water'). The concept credited Maine Emergency Management Agency for the same figure; that page could not be loaded, so the Illinois Extension page is the cited source.",
+  "https://secure.in.gov/oucc/watersewer/tips-and-publications/preventing-frozen-pipes and https://www.outagamie.gov/files/assets/county/v/1/hhs-ph/documents/preventing-and-thawing-frozen-pipes.pdf (state and county guides: keep the faucet open and thaw with a hair dryer, never an open flame)"
+ ],
+ "stills_media": {
+  "s1.jpg": "https://cdn.revid.ai/ai-gen/Si2RYSTrM.jpg",
+  "s2.jpg": "https://cdn.revid.ai/ai-gen/Mkvy6MD5D.jpg",
+  "s3.jpg": "https://cdn.revid.ai/ai-gen/uoZGfHLcd.jpg",
+  "s4.jpg": "episodes/007-burst-pipe/stills/s3.jpg",
+  "s5.jpg": "episodes/007-burst-pipe/stills/s4.jpg",
+  "s6.jpg": "https://cdn.revid.ai/ai-gen/Z94qVJ___.jpg",
+  "s7.jpg": "https://cdn.revid.ai/ai-gen/CaK9Yd7wL.jpg",
+  "s8.jpg": "episodes/007-burst-pipe/stills/s7.jpg"
+ },
+ "stills_note": "5 new stills generated, all passed QC first try. s4, s5, s8 reused from episode 7 (same basement set). Gag moved from the outdoor pipe to a pipe on the basement's outside wall to keep one location.",
+ "script": "First freeze tonight? Homie's got you, little pipe.\n\nScarf on. Heat on ninety. Toasty!\n\nUh oh. Not toasty!\n\nA crack just an eighth of an inch wide can spill up to two hundred fifty gallons of water a day.\n\nOne. Find your main water shutoff now, and make sure it turns.\n\nTwo. On freezing nights, open the sink cabinets and let the faucet drip.\n\nThree. Frozen pipe? Open the faucet and warm it with a hair dryer. Never a flame.\n\nIf it bursts, shut off the water, take photos and call your insurer.\n\nIf Homie can handle it, so can you.",
+ "audio_note": "Revid voice render was 37.12 s of voice; audio.m4a is the first 37.9 s sped up with ffmpeg atempo=1.1, caption times divided by 1.1",
+ "audio_end": 34.45,
+ "end_card": {
+  "seconds": 2.2,
+  "line1": "SAVE THIS.",
+  "line2": "YOUR HOUSE IS NEXT.",
+  "handle": "@homiethehouseguy"
+ },
+ "captions_stop": 31.71,
+ "cover": {
+  "still": "s3.jpg",
+  "zoom": 1.0,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "shift_down": 400,
+  "lines": [
+   "FROZEN PIPES?",
+   "DON'T DO THIS."
+  ]
+ },
+ "shots": [
+  {
+   "still": "s1.jpg",
+   "start": 0.0,
+   "end": 3.13,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "still": "s2.jpg",
+   "start": 3.13,
+   "end": 6.33,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "still": "s3.jpg",
+   "start": 6.33,
+   "end": 8.28,
+   "zoom": [
+    1.04,
+    1.1
+   ],
+   "focus": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "still": "s4.jpg",
+   "start": 8.28,
+   "end": 13.89,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "still": "s5.jpg",
+   "start": 13.89,
+   "end": 18.07,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.4,
+    0.45
+   ]
+  },
+  {
+   "still": "s6.jpg",
+   "start": 18.07,
+   "end": 22.51,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "still": "s7.jpg",
+   "start": 22.51,
+   "end": 27.71,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "still": "s8.jpg",
+   "start": 27.71,
+   "end": 31.71,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "still": "s8.jpg",
+   "start": 31.71,
+   "end": 36.65,
+   "zoom": [
+    1.06,
+    1.12
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ]
+  }
+ ],
+ "captions": [
+  [
+   0.07,
+   "First freeze tonight?"
+  ],
+  [
+   1.38,
+   "Homie's got you"
+  ],
+  [
+   2.25,
+   "little pipe"
+  ],
+  [
+   3.13,
+   "Scarf on"
+  ],
+  [
+   4.0,
+   "Heat on ninety"
+  ],
+  [
+   5.38,
+   "Toasty!"
+  ],
+  [
+   6.33,
+   "Uh oh"
+  ],
+  [
+   7.05,
+   "Not toasty!"
+  ],
+  [
+   8.28,
+   "A crack just an"
+  ],
+  [
+   9.16,
+   "eighth of an inch"
+  ],
+  [
+   9.82,
+   "wide can spill up"
+  ],
+  [
+   10.76,
+   "to two hundred fifty"
+  ],
+  [
+   12.0,
+   "gallons of water"
+  ],
+  [
+   12.8,
+   "a day"
+  ],
+  [
+   13.89,
+   "One"
+  ],
+  [
+   14.51,
+   "Find your main water"
+  ],
+  [
+   15.42,
+   "shutoff now"
+  ],
+  [
+   16.47,
+   "and make sure it"
+  ],
+  [
+   17.27,
+   "turns"
+  ],
+  [
+   18.07,
+   "Two"
+  ],
+  [
+   18.62,
+   "On freezing nights"
+  ],
+  [
+   19.71,
+   "open the sink cabinets"
+  ],
+  [
+   20.87,
+   "and let the faucet"
+  ],
+  [
+   21.77,
+   "drip"
+  ],
+  [
+   22.51,
+   "Three"
+  ],
+  [
+   23.16,
+   "Frozen pipe?"
+  ],
+  [
+   24.07,
+   "Open the faucet"
+  ],
+  [
+   24.98,
+   "and warm it with"
+  ],
+  [
+   25.56,
+   "a hair dryer"
+  ],
+  [
+   26.55,
+   "Never a flame"
+  ],
+  [
+   27.71,
+   "If it bursts"
+  ],
+  [
+   28.62,
+   "shut off the water"
+  ],
+  [
+   29.64,
+   "take photos and"
+  ],
+  [
+   30.55,
+   "call your insurer"
+  ]
+ ],
+ "overlays": [
+  {
+   "type": "hook",
+   "start": 0.2,
+   "end": 3.13,
+   "lines": [
+    "FROZEN PIPES?",
+    "DON'T DO THIS."
+   ],
+   "y": 1180
+  },
+  {
+   "type": "tag",
+   "start": 0.4,
+   "end": 3.13,
+   "text": "FIRST FREEZE",
+   "color": "orange",
+   "x": 780,
+   "y": 420,
+   "rot": -4
+  },
+  {
+   "type": "tag",
+   "start": 3.13,
+   "end": 4.0,
+   "text": "SCARF ON",
+   "color": "yellow",
+   "x": 820,
+   "y": 1000,
+   "rot": -4
+  },
+  {
+   "type": "stamp",
+   "start": 4.0,
+   "end": 5.38,
+   "text": "HEAT: 90",
+   "color": "red",
+   "x": 800,
+   "y": 560,
+   "rot": -6
+  },
+  {
+   "type": "tag",
+   "start": 5.38,
+   "end": 6.33,
+   "text": "TOASTY!",
+   "color": "yellow",
+   "x": 820,
+   "y": 1000,
+   "rot": 4
+  },
+  {
+   "type": "impact",
+   "at": 6.38,
+   "dur": 1.3,
+   "text": "BURST!",
+   "x": 820,
+   "y": 560
+  },
+  {
+   "type": "tag",
+   "start": 7.05,
+   "end": 8.28,
+   "text": "NOT TOASTY",
+   "color": "orange",
+   "x": 320,
+   "y": 1300,
+   "rot": -5
+  },
+  {
+   "type": "counter",
+   "start": 8.379999999999999,
+   "end": 13.89,
+   "value": 250,
+   "suffix": " GAL",
+   "color": "blue",
+   "icon": "drop",
+   "count_secs": 2.4,
+   "labels": [
+    [
+     8.28,
+     "FROM A 1/8 INCH CRACK"
+    ],
+    [
+     12.0,
+     "OF WATER A DAY"
+    ],
+    [
+     12.8,
+     "U. OF ILLINOIS EXTENSION"
+    ]
+   ],
+   "y": 1190,
+   "suffix_always": " GAL"
+  },
+  {
+   "type": "step",
+   "start": 13.89,
+   "end": 18.07,
+   "n": 1,
+   "text": "Find your main shutoff",
+   "from": "left",
+   "y": 1230
+  },
+  {
+   "type": "tag",
+   "start": 16.47,
+   "end": 18.07,
+   "text": "MAKE SURE IT TURNS",
+   "color": "yellow",
+   "x": 700,
+   "y": 330,
+   "rot": -4
+  },
+  {
+   "type": "step",
+   "start": 18.07,
+   "end": 22.51,
+   "n": 2,
+   "text": "Open the sink cabinets",
+   "from": "right",
+   "y": 340
+  },
+  {
+   "type": "tag",
+   "start": 18.62,
+   "end": 22.51,
+   "text": "FREEZING NIGHTS",
+   "color": "orange",
+   "x": 720,
+   "y": 520,
+   "rot": 3
+  },
+  {
+   "type": "tag",
+   "start": 20.87,
+   "end": 22.51,
+   "text": "LET IT DRIP",
+   "color": "yellow",
+   "x": 360,
+   "y": 640,
+   "rot": -4
+  },
+  {
+   "type": "step",
+   "start": 22.51,
+   "end": 27.71,
+   "n": 3,
+   "text": "Thaw with a hair dryer",
+   "from": "left",
+   "y": 1230
+  },
+  {
+   "type": "tag",
+   "start": 24.07,
+   "end": 27.71,
+   "text": "FAUCET OPEN",
+   "color": "yellow",
+   "x": 780,
+   "y": 330,
+   "rot": -4
+  },
+  {
+   "type": "stamp",
+   "start": 26.55,
+   "end": 27.71,
+   "text": "NO FLAME!",
+   "color": "red",
+   "x": 740,
+   "y": 480,
+   "rot": -6
+  },
+  {
+   "type": "tag",
+   "start": 27.71,
+   "end": 31.71,
+   "text": "IF IT BURSTS",
+   "color": "orange",
+   "x": 780,
+   "y": 400,
+   "rot": -4
+  },
+  {
+   "type": "tag",
+   "start": 28.62,
+   "end": 31.71,
+   "text": "WATER OFF",
+   "color": "yellow",
+   "x": 780,
+   "y": 520,
+   "rot": 3
+  },
+  {
+   "type": "tag",
+   "start": 29.64,
+   "end": 31.71,
+   "text": "TAKE PHOTOS",
+   "color": "yellow",
+   "x": 780,
+   "y": 640,
+   "rot": -3
+  },
+  {
+   "type": "check",
+   "start": 30.55,
+   "end": 31.71,
+   "text": "CALL INSURER",
+   "y": 1230
+  },
+  {
+   "type": "catchphrase",
+   "start": 31.71,
+   "end": 34.45,
+   "verb": "HANDLE IT",
+   "y": 1180
+  }
+ ],
+ "uploads": {
+  "video_url": "https://cdn.revid.ai/uploads/api/4JOD0vqFpw1oiwjCIcku/1796140884849-6lrc3ipm-homie-fixes-021-frozen-pipes.mp4",
+  "cover_url": "https://cdn.revid.ai/uploads/api/4JOD0vqFpw1oiwjCIcku/1796140885739-lxbl8x7g-homie-fixes-021-cover.jpg"
+ },
+ "review_ts": "1796140910.197889",
+ "credits": {
+  "before": 1649,
+  "after": 1579,
+  "used": 70
+ }
+}
