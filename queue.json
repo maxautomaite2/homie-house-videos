@@ -57,14 +57,15 @@
     "On freezing nights open the cabinets under sinks on outside walls and let those faucets drip",
     "Frozen pipe? Open the faucet and warm it with a hair dryer or hot towels, never an open flame; if it bursts, shut off the water, photograph everything and call your insurer"
    ],
-   "note": "Replaced on 2026-11-12 by vertical topics (Max); re-propose only as one of the max 2 fix-it slots; Re-proposed from backlog. Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-01 (University of Illinois Extension; Maine EMA page would not load). Produced 2026-12-01 and posted for review; publish at the next window after an approve in the review thread; Aaron approved in the review thread 2026-12-01 11:05am ET. Held on 2026-12-01: Instagram needs reconnecting in Revid and episode 20 is first in line (one episode per day). Publish at the first window on a day after episode 20 is posted. Hold note posted in the review thread 2026-12-01, do not repeat it",
+   "note": "Replaced on 2026-11-12 by vertical topics (Max); re-propose only as one of the max 2 fix-it slots; Re-proposed from backlog. Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-01 (University of Illinois Extension; Maine EMA page would not load). Produced 2026-12-01 and posted for review; publish at the next window after an approve in the review thread; Aaron approved in the review thread 2026-12-01 11:05am ET. Held on 2026-12-01: Instagram needs reconnecting in Revid and episode 20 is first in line (one episode per day). Publish at the first window on a day after episode 20 is posted. Hold note posted in the review thread 2026-12-01, do not repeat it; 2026-12-02: episode 20 posted today, so this one publishes at the first window on 2026-12-03",
    "vertical": "fix-it",
    "scheduled_for": "2026-12-01",
    "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30",
    "episode": "episodes/021-frozen-pipes",
    "episode_number": 21,
    "review_ts": "1796140910.197889",
-   "revid_content_id": "mAwwQsGjjjMNSo5Xm076"
+   "revid_content_id": "mAwwQsGjjjMNSo5Xm076",
+   "publish_not_before": "2026-12-03"
   },
   {
    "number": 5,
@@ -502,7 +503,7 @@
    "title": "Cyber Monday Porch Pirates",
    "vertical": "home security",
    "verb": "HANDLE IT",
-   "status": "in_review",
+   "status": "posted",
    "scheduled_for": "2026-11-30",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1795435551.398429",
@@ -513,13 +514,14 @@
     "Track deliveries, ask a neighbor to grab them or require a signature on big orders",
     "Add a doorbell camera or a porch lockbox, and report any theft to the seller and carrier"
    ],
-   "note": "Weekly concepts posted 2026-11-23; stat to be fact-checked before production; stat fact-checked 2026-11-30: Security.org's 24% (2025) was lifetime, not past year; script uses their 2026 figure, 3 in 10 adults, about 80 million. Produced 2026-11-30 and posted for review; publish at the next window after an approve in the review thread; Aaron approved in the review thread 2026-11-30 11:22am ET. Held on 2026-11-30 because episode 19 was posted that day (one episode per day): publish at the first window on or after 2026-12-01 (or the same day if Max or Aaron reply \"go today\" in the review thread). Hold note posted in the review thread 2026-11-30, do not repeat it; 2026-12-01 1:33pm ET run: publish blocked, Revid says the Instagram account needs to be reconnected in Revid settings (nothing went out on any platform). Said so in the review thread with an Aaron mention, do not repeat it. Publish at the next window once list_social_accounts no longer shows tokenInvalid for Instagram; 2026-12-01 4:33pm ET run: Instagram still tokenInvalid in Revid, nothing published, nothing new posted in the thread",
+   "note": "Weekly concepts posted 2026-11-23; stat to be fact-checked before production; stat fact-checked 2026-11-30: Security.org's 24% (2025) was lifetime, not past year; script uses their 2026 figure, 3 in 10 adults, about 80 million. Produced 2026-11-30 and posted for review; publish at the next window after an approve in the review thread; Aaron approved in the review thread 2026-11-30 11:22am ET. Held on 2026-11-30 because episode 19 was posted that day (one episode per day): publish at the first window on or after 2026-12-01 (or the same day if Max or Aaron reply \"go today\" in the review thread). Hold note posted in the review thread 2026-11-30, do not repeat it; 2026-12-01 1:33pm ET run: publish blocked, Revid says the Instagram account needs to be reconnected in Revid settings (nothing went out on any platform). Said so in the review thread with an Aaron mention, do not repeat it. Publish at the next window once list_social_accounts no longer shows tokenInvalid for Instagram; 2026-12-01 4:33pm ET run: Instagram still tokenInvalid in Revid, nothing published, nothing new posted in the thread; 2026-12-02 1:33pm ET run: Instagram reconnected, published to Instagram, TikTok and YouTube Shorts at 1:37pm ET (Revid content 36a14964-4ee5-4563-9d55-f6e081183758, YouTube https://www.youtube.com/watch?v=nMvO04YQGko). Posted reply sent in the review thread",
    "episode": "episodes/020-porch-pirates",
    "episode_number": 20,
    "review_ts": "1796054718.802029",
    "revid_content_id": "uu6tSFDiGB5v91HJ2bzk",
    "approved_by": "Aaron, Slack reply 'approve' on 2026-11-23",
-   "publish_not_before": "2026-12-01"
+   "publish_not_before": "2026-12-01",
+   "posted_at": "2026-12-02T13:37:00-05:00"
   },
   {
    "number": 25,
@@ -537,13 +539,13 @@
    "status": "in_review",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
-   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-02 (DOE Energy Saver, Which Water Heater Is Right for You: storage water heaters last 10-15 years). Produced 2026-12-02 and posted for review; publish at the next window after an approve in the review thread",
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-02 (DOE Energy Saver, Which Water Heater Is Right for You: storage water heaters last 10-15 years). Produced 2026-12-02 and posted for review; publish at the next window after an approve in the review thread; Aaron approved in the review thread 2026-12-02 11:06am ET. Held (one episode per day, behind episodes 20 and 21): publish at the first window on or after 2026-12-04, after episode 21 is posted. Hold note posted in the review thread 2026-12-02, do not repeat it",
    "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30",
    "episode": "episodes/022-water-heater",
    "episode_number": 22,
    "review_ts": "1796227485.187479",
    "revid_content_id": "d0teUDRVsfCk68VU3JIv",
-   "publish_not_before": "2026-12-02"
+   "publish_not_before": "2026-12-04"
   },
   {
    "number": 26,
