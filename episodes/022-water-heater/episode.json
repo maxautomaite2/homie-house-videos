@@ -1,0 +1,533 @@
+{
+ "number": 22,
+ "concept_number": 25,
+ "slug": "homie-fixes-022-water-heater",
+ "series_label": "HOMIE FIXES #22",
+ "topic": "Water heater quits before the holiday guests",
+ "vertical": "home warranty",
+ "catchphrase_verb": "FIGURE IT OUT",
+ "caption": "A tank water heater usually lasts 10 to 15 years. Hauling pots up the stairs is not a plan.",
+ "hashtags": [
+  "#homewarranty",
+  "#waterheater",
+  "#homeownertips",
+  "#holidayguests"
+ ],
+ "status": "in_review",
+ "revid_audio_project": "d0teUDRVsfCk68VU3JIv",
+ "set": "https://cdn.revid.ai/ai-gen/o_xoi8IW5.jpg",
+ "sources": [
+  "https://www.energy.gov/energysaver/articles/which-water-heater-right-you (U.S. Department of Energy, Energy Saver, 'Which Water Heater Is Right for You?': storage water heaters 'Lasts 10-15 years'; 'water heaters typically last about 10 to 15 years')"
+ ],
+ "stills_media": {
+  "s1.jpg": "https://cdn.revid.ai/ai-gen/muDk2SJjP.jpg",
+  "s2.jpg": "https://cdn.revid.ai/ai-gen/d-OfBfsAj.jpg",
+  "s3.jpg": "https://cdn.revid.ai/ai-gen/cCZjaDN8a.jpg",
+  "s4.jpg": "https://cdn.revid.ai/ai-gen/7XA8Bf55I.jpg",
+  "s5.jpg": "https://cdn.revid.ai/ai-gen/2xVGZ90z0.jpg",
+  "s6.jpg": "episodes/014-furnace-quits/stills/s6.jpg",
+  "s7.jpg": "https://cdn.revid.ai/ai-gen/wXz7JhZRY.jpg",
+  "s8.jpg": "https://cdn.revid.ai/ai-gen/Gmjm-3W5w.jpg"
+ },
+ "stills_note": "7 new stills generated, all passed QC first try. s6 (reading the warranty papers) reused from episode 14 (same basement set). The guest's scream happens off screen upstairs so the whole episode stays in the basement set.",
+ "script": "Holiday guests are here! Hot showers for everyone!\n\nWait. Was that a scream?\n\nIce cold? Don't worry. Hot water, coming through!\n\nPhew. Only fourteen more trips.\n\nA tank water heater usually lasts about ten to fifteen years.\n\nOne. Check the easy stuff. Electric? Check the breaker. Gas? Follow only the relight label on the tank. Smell gas? Get everyone out and call the gas company.\n\nTwo. Find its age on the label, and read your home warranty or manufacturer warranty for what's covered and the service fee.\n\nThree. Leaking at the base? Shut off its water and the power or gas, and call a licensed plumber. Get repair or replace in writing.\n\nIf Homie can figure it out, so can you.",
+ "audio_note": "Revid voice render was 49.7 s of voice. audio.m4a cuts 'Wait.', 'Phew.' and 'Check the easy stuff.' at quiet gaps (30 ms crossfades), fades out after the catchphrase and speeds up 1.3x with ffmpeg atempo (pitch kept); caption times shifted and divided by 1.3",
+ "audio_end": 36.0,
+ "end_card": {
+  "seconds": 2.2,
+  "line1": "SAVE THIS.",
+  "line2": "YOUR HOUSE IS NEXT.",
+  "handle": "@homiethehouseguy"
+ },
+ "captions_stop": 33.25,
+ "cover": {
+  "still": "s2.jpg",
+  "zoom": 1.0,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "shift_down": 360,
+  "lines": [
+   "NO HOT WATER?",
+   "DON'T DO THIS."
+  ]
+ },
+ "shots": [
+  {
+   "still": "s1.jpg",
+   "start": 0.0,
+   "end": 2.92,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "still": "s2.jpg",
+   "start": 2.92,
+   "end": 5.01,
+   "zoom": [
+    1.04,
+    1.1
+   ],
+   "focus": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "still": "s3.jpg",
+   "start": 5.01,
+   "end": 8.89,
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "focus": [
+    0.4,
+    0.45
+   ]
+  },
+  {
+   "still": "s4.jpg",
+   "start": 8.89,
+   "end": 12.4,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "still": "s5.jpg",
+   "start": 12.4,
+   "end": 20.27,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.6,
+    0.6
+   ]
+  },
+  {
+   "still": "s6.jpg",
+   "start": 20.27,
+   "end": 26.45,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "still": "s7.jpg",
+   "start": 26.45,
+   "end": 33.25,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "still": "s8.jpg",
+   "start": 33.25,
+   "end": 38.2,
+   "zoom": [
+    1.04,
+    1.1
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ]
+  }
+ ],
+ "captions": [
+  [
+   0.05,
+   "Holiday guests are"
+  ],
+  [
+   0.92,
+   "here!"
+  ],
+  [
+   1.29,
+   "Hot showers for"
+  ],
+  [
+   2.15,
+   "everyone!"
+  ],
+  [
+   2.92,
+   "Was that a scream?"
+  ],
+  [
+   4.02,
+   "Ice cold?"
+  ],
+  [
+   5.01,
+   "Don't worry"
+  ],
+  [
+   5.68,
+   "Hot water"
+  ],
+  [
+   6.3,
+   "coming through!"
+  ],
+  [
+   7.23,
+   "Only fourteen more"
+  ],
+  [
+   8.15,
+   "trips"
+  ],
+  [
+   8.89,
+   "A tank water heater"
+  ],
+  [
+   9.82,
+   "usually lasts about"
+  ],
+  [
+   10.74,
+   "ten to fifteen years"
+  ],
+  [
+   12.4,
+   "One"
+  ],
+  [
+   12.88,
+   "Electric?"
+  ],
+  [
+   13.56,
+   "Check the breaker"
+  ],
+  [
+   14.48,
+   "Gas?"
+  ],
+  [
+   15.1,
+   "Follow only the"
+  ],
+  [
+   15.84,
+   "relight label on"
+  ],
+  [
+   16.58,
+   "the tank"
+  ],
+  [
+   17.25,
+   "Smell gas?"
+  ],
+  [
+   18.05,
+   "Get everyone out"
+  ],
+  [
+   18.92,
+   "and call the gas"
+  ],
+  [
+   19.53,
+   "company"
+  ],
+  [
+   20.27,
+   "Two"
+  ],
+  [
+   20.82,
+   "Find its age on"
+  ],
+  [
+   21.62,
+   "the label"
+  ],
+  [
+   22.18,
+   "and read your home"
+  ],
+  [
+   22.85,
+   "warranty or manufacturer"
+  ],
+  [
+   24.02,
+   "warranty for what's"
+  ],
+  [
+   24.92,
+   "covered and the"
+  ],
+  [
+   25.44,
+   "service fee"
+  ],
+  [
+   26.45,
+   "Three"
+  ],
+  [
+   26.92,
+   "Leaking at the base?"
+  ],
+  [
+   27.9,
+   "Shut off its water"
+  ],
+  [
+   28.7,
+   "and the power or"
+  ],
+  [
+   29.38,
+   "gas"
+  ],
+  [
+   29.87,
+   "and call a licensed"
+  ],
+  [
+   30.67,
+   "plumber"
+  ],
+  [
+   31.28,
+   "Get repair or replace"
+  ],
+  [
+   32.45,
+   "in writing"
+  ]
+ ],
+ "overlays": [
+  {
+   "type": "hook",
+   "start": 0.2,
+   "end": 2.92,
+   "lines": [
+    "NO HOT WATER?",
+    "DON'T DO THIS."
+   ],
+   "y": 1300
+  },
+  {
+   "type": "tag",
+   "start": 1.29,
+   "end": 2.92,
+   "text": "HOT SHOWERS FOR ALL!",
+   "color": "yellow",
+   "x": 560,
+   "y": 1700,
+   "rot": -3
+  },
+  {
+   "type": "impact",
+   "at": 2.95,
+   "dur": 1.2,
+   "text": "AAAAH!",
+   "x": 820,
+   "y": 430
+  },
+  {
+   "type": "tag",
+   "start": 4.02,
+   "end": 5.01,
+   "text": "ICE COLD!",
+   "color": "orange",
+   "x": 300,
+   "y": 1300,
+   "rot": -5
+  },
+  {
+   "type": "tag",
+   "start": 5.68,
+   "end": 7.23,
+   "text": "HOT WATER DELIVERY",
+   "color": "yellow",
+   "x": 560,
+   "y": 1700,
+   "rot": -4
+  },
+  {
+   "type": "stamp",
+   "start": 7.23,
+   "end": 8.89,
+   "text": "14 MORE TRIPS",
+   "color": "red",
+   "x": 560,
+   "y": 1700,
+   "rot": -6
+  },
+  {
+   "type": "counter",
+   "start": 8.99,
+   "end": 12.4,
+   "value": 10,
+   "suffix": "-15 YRS",
+   "color": "teal",
+   "count_secs": 1.0,
+   "labels": [
+    [
+     8.99,
+     "TANK WATER HEATER"
+    ],
+    [
+     10.74,
+     "U.S. DEPT. OF ENERGY"
+    ]
+   ],
+   "y": 1300
+  },
+  {
+   "type": "step",
+   "start": 12.4,
+   "end": 20.27,
+   "n": 1,
+   "text": "Check the easy stuff",
+   "from": "right",
+   "y": 340
+  },
+  {
+   "type": "tag",
+   "start": 12.88,
+   "end": 14.48,
+   "text": "ELECTRIC? BREAKER ON?",
+   "color": "yellow",
+   "x": 540,
+   "y": 1700,
+   "rot": -3
+  },
+  {
+   "type": "tag",
+   "start": 14.48,
+   "end": 17.25,
+   "text": "GAS? RELIGHT LABEL ONLY",
+   "color": "yellow",
+   "x": 540,
+   "y": 1700,
+   "rot": -3
+  },
+  {
+   "type": "tag",
+   "start": 17.25,
+   "end": 20.27,
+   "text": "SMELL GAS? GET OUT",
+   "color": "red",
+   "x": 540,
+   "y": 1700,
+   "rot": -3
+  },
+  {
+   "type": "step",
+   "start": 20.27,
+   "end": 26.45,
+   "n": 2,
+   "text": "Read your warranty",
+   "from": "left",
+   "y": 1230
+  },
+  {
+   "type": "tag",
+   "start": 20.82,
+   "end": 22.18,
+   "text": "AGE ON THE LABEL",
+   "color": "yellow",
+   "x": 560,
+   "y": 1700,
+   "rot": -4
+  },
+  {
+   "type": "tag",
+   "start": 22.85,
+   "end": 26.45,
+   "text": "COVERED? SERVICE FEE?",
+   "color": "yellow",
+   "x": 560,
+   "y": 1700,
+   "rot": -4
+  },
+  {
+   "type": "step",
+   "start": 26.45,
+   "end": 31.28,
+   "n": 3,
+   "text": "Leaking? Shut it off",
+   "from": "right",
+   "y": 1230
+  },
+  {
+   "type": "tag",
+   "start": 27.9,
+   "end": 29.87,
+   "text": "WATER + POWER OR GAS OFF",
+   "color": "orange",
+   "x": 540,
+   "y": 1700,
+   "rot": -3
+  },
+  {
+   "type": "tag",
+   "start": 29.87,
+   "end": 31.28,
+   "text": "LICENSED PLUMBER",
+   "color": "teal",
+   "x": 540,
+   "y": 1700,
+   "rot": -3
+  },
+  {
+   "type": "check",
+   "start": 31.28,
+   "end": 33.25,
+   "text": "IN WRITING",
+   "y": 1230
+  },
+  {
+   "type": "catchphrase",
+   "start": 33.25,
+   "end": 36.0,
+   "verb": "FIGURE IT OUT",
+   "y": 1300
+  }
+ ],
+ "uploads": {
+  "video_url": "https://cdn.revid.ai/uploads/api/4JOD0vqFpw1oiwjCIcku/1796227461768-3izgadez-homie-fixes-022-water-heater.mp4",
+  "cover_url": "https://cdn.revid.ai/uploads/api/4JOD0vqFpw1oiwjCIcku/1796227462530-a5isng04-homie-fixes-022-cover.jpg"
+ },
+ "review_ts": "1796227485.187479",
+ "credits": {
+  "before": 1579,
+  "after": 1501,
+  "used": 78
+ }
+}

@@ -534,11 +534,16 @@
     "Find the age on the label and read your home warranty or manufacturer warranty for what is covered and the service fee",
     "Leaking at the base? Shut off its water and power or gas and book a licensed plumber, repair vs replace in writing"
    ],
-   "status": "approved",
+   "status": "in_review",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
-   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production",
-   "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30"
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-02 (DOE Energy Saver, Which Water Heater Is Right for You: storage water heaters last 10-15 years). Produced 2026-12-02 and posted for review; publish at the next window after an approve in the review thread",
+   "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30",
+   "episode": "episodes/022-water-heater",
+   "episode_number": 22,
+   "review_ts": "1796227485.187479",
+   "revid_content_id": "d0teUDRVsfCk68VU3JIv",
+   "publish_not_before": "2026-12-02"
   },
   {
    "number": 26,
