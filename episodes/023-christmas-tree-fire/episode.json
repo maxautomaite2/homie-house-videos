@@ -1,0 +1,518 @@
+{
+ "number": 23,
+ "concept_number": 26,
+ "slug": "homie-fixes-023-christmas-tree-fire",
+ "series_label": "HOMIE FIXES #23",
+ "topic": "Christmas tree fire: is it covered?",
+ "vertical": "home insurance",
+ "catchphrase_verb": "FIGURE IT OUT",
+ "caption": "About 143 home fires a year start with a Christmas tree. Eggnog is not the fix.",
+ "hashtags": [
+  "#homeinsurance",
+  "#christmastree",
+  "#firesafety",
+  "#homeownertips"
+ ],
+ "status": "in_review",
+ "revid_audio_project": "DdVxyGSZ1ZSA6r83cMUg",
+ "set": "https://cdn.revid.ai/ai-gen/MaFxL4FzT.jpg",
+ "sources": [
+  "https://fpe.umd.edu/release/university-of-maryland-annual-christmas-tree-fire-safety-demonstration (University of Maryland Fire Protection Engineering, Dec 1 2026, citing NFPA: 'between 2020 and 2024, there was an estimated annual average of 143 home structure fires that began with Christmas trees')",
+  "https://www.firesafe.sc.gov/weekly/ChristmasTreeSafetyTips.pdf (Christmas tree safety tips: keep the tree at least three feet from heat sources, water daily, replace lights with worn cords, turn lights off at bedtime or when leaving)"
+ ],
+ "stills_media": {
+  "s1.jpg": "https://cdn.revid.ai/ai-gen/B6vZ_lvqs.jpg",
+  "s2.jpg": "https://cdn.revid.ai/ai-gen/6YxI9Vn37.jpg",
+  "s3.jpg": "https://cdn.revid.ai/ai-gen/8DzyqIZ9v.jpg",
+  "s4.jpg": "https://cdn.revid.ai/ai-gen/3FPxbWAzO.jpg",
+  "s5.jpg": "https://cdn.revid.ai/ai-gen/PSR5mHQXm.jpg",
+  "s6.jpg": "https://cdn.revid.ai/ai-gen/c_v67ZpA9F.jpg",
+  "s7.jpg": "https://cdn.revid.ai/ai-gen/UhV1HPUNO.jpg",
+  "s8.jpg": "https://cdn.revid.ai/ai-gen/qX49L1wJG.jpg",
+  "s9.jpg": "https://cdn.revid.ai/ai-gen/x-K9lcH9Z.jpg",
+  "s10.jpg": "https://cdn.revid.ai/ai-gen/dvmX4BPoM.jpg"
+ },
+ "stills_note": "New set: living room at Christmas (set.jpg, from the living room set). 10 stills; s2 regenerated once (first try had words on the eggnog carton). Concept stat 'about 160' updated to NFPA's latest figure, 143 a year (2020 to 2024).",
+ "script": "My tree is extra crunchy this year!\n\nNo water? No problem. Eggnog!\n\nSix light strands, one outlet. Festive!\n\nUh oh.\n\nOn average, one hundred forty-three home fires a year start with a Christmas tree.\n\nOne. Water it every day, and keep it three feet from heaters, candles and the fireplace.\n\nTwo. Toss frayed lights, and turn them off at bedtime or when you leave.\n\nThree. Video every room and the gifts now, and check your policy's personal property limit.\n\nAfter any fire, call your insurer before you toss anything.\n\nIf Homie can figure it out, so can you.",
+ "audio_note": "Revid voice render was 38.2 s of voice. audio.m4a = voice+music sped up 1.12x with ffmpeg atempo (pitch kept), faded out after the catchphrase; caption times divided by 1.12",
+ "audio_end": 35.0,
+ "end_card": {
+  "seconds": 2.2,
+  "line1": "SAVE THIS.",
+  "line2": "YOUR HOUSE IS NEXT.",
+  "handle": "@homiethehouseguy"
+ },
+ "captions_stop": 31.86,
+ "cover": {
+  "still": "s4.jpg",
+  "zoom": 1.0,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "shift_down": 360,
+  "lines": [
+   "CHRISTMAS TREE?",
+   "DON'T DO THIS."
+  ]
+ },
+ "shots": [
+  {
+   "still": "s1.jpg",
+   "start": 0.0,
+   "end": 2.57,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "still": "s2.jpg",
+   "start": 2.57,
+   "end": 5.43,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.4,
+    0.6
+   ]
+  },
+  {
+   "still": "s3.jpg",
+   "start": 5.43,
+   "end": 8.5,
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "still": "s4.jpg",
+   "start": 8.5,
+   "end": 11.29,
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "still": "s5.jpg",
+   "start": 11.29,
+   "end": 14.0,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "still": "s6.jpg",
+   "start": 14.0,
+   "end": 19.07,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.6,
+    0.55
+   ]
+  },
+  {
+   "still": "s7.jpg",
+   "start": 19.07,
+   "end": 23.07,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "still": "s8.jpg",
+   "start": 23.07,
+   "end": 28.29,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "still": "s9.jpg",
+   "start": 28.29,
+   "end": 31.86,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "still": "s10.jpg",
+   "start": 31.86,
+   "end": 37.2,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ]
+  }
+ ],
+ "captions": [
+  [
+   0.07,
+   "My tree is extra"
+  ],
+  [
+   1.36,
+   "crunchy this year"
+  ],
+  [
+   2.57,
+   "No water?"
+  ],
+  [
+   3.36,
+   "No problem"
+  ],
+  [
+   4.43,
+   "Eggnog"
+  ],
+  [
+   5.43,
+   "Six light strands"
+  ],
+  [
+   6.57,
+   "one outlet"
+  ],
+  [
+   7.5,
+   "Festive"
+  ],
+  [
+   8.5,
+   "Uh oh"
+  ],
+  [
+   9.36,
+   "On average"
+  ],
+  [
+   10.21,
+   "one hundred forty-three"
+  ],
+  [
+   11.29,
+   "home fires a year"
+  ],
+  [
+   12.36,
+   "start with a Christmas"
+  ],
+  [
+   13.29,
+   "tree"
+  ],
+  [
+   14.0,
+   "One"
+  ],
+  [
+   14.57,
+   "Water it every day"
+  ],
+  [
+   15.74,
+   "and keep it three"
+  ],
+  [
+   16.5,
+   "feet from heaters"
+  ],
+  [
+   17.36,
+   "candles and the"
+  ],
+  [
+   18.14,
+   "fireplace"
+  ],
+  [
+   19.07,
+   "Two"
+  ],
+  [
+   19.71,
+   "Toss frayed lights"
+  ],
+  [
+   20.71,
+   "and turn them off"
+  ],
+  [
+   21.36,
+   "at bedtime or when"
+  ],
+  [
+   22.32,
+   "you leave"
+  ],
+  [
+   23.07,
+   "Three"
+  ],
+  [
+   23.71,
+   "Video every room"
+  ],
+  [
+   24.79,
+   "and the gifts now"
+  ],
+  [
+   26.03,
+   "and check your policy's"
+  ],
+  [
+   27.11,
+   "personal property"
+  ],
+  [
+   27.71,
+   "limit"
+  ],
+  [
+   28.29,
+   "After any fire"
+  ],
+  [
+   29.46,
+   "call your insurer"
+  ],
+  [
+   30.21,
+   "before you toss"
+  ],
+  [
+   31.07,
+   "anything"
+  ]
+ ],
+ "overlays": [
+  {
+   "type": "hook",
+   "start": 0.2,
+   "end": 2.57,
+   "lines": [
+    "CHRISTMAS TREE?",
+    "DON'T DO THIS."
+   ],
+   "y": 1300
+  },
+  {
+   "type": "tag",
+   "start": 1.36,
+   "end": 2.57,
+   "text": "EXTRA CRUNCHY",
+   "color": "orange",
+   "x": 360,
+   "y": 1700,
+   "rot": -4
+  },
+  {
+   "type": "tag",
+   "start": 4.43,
+   "end": 5.43,
+   "text": "EGGNOG?!",
+   "color": "yellow",
+   "x": 560,
+   "y": 1700,
+   "rot": -4
+  },
+  {
+   "type": "tag",
+   "start": 5.43,
+   "end": 7.5,
+   "text": "6 STRANDS, 1 OUTLET",
+   "color": "orange",
+   "x": 540,
+   "y": 1700,
+   "rot": -3
+  },
+  {
+   "type": "stamp",
+   "start": 7.5,
+   "end": 8.5,
+   "text": "OVERLOADED",
+   "color": "red",
+   "x": 420,
+   "y": 1000,
+   "rot": -6
+  },
+  {
+   "type": "impact",
+   "at": 8.53,
+   "dur": 1.2,
+   "text": "FWOOSH!",
+   "x": 320,
+   "y": 620
+  },
+  {
+   "type": "counter",
+   "start": 9.45,
+   "end": 14.0,
+   "value": 143,
+   "suffix": "",
+   "color": "red",
+   "count_secs": 1.0,
+   "labels": [
+    [
+     9.45,
+     "HOME FIRES A YEAR"
+    ],
+    [
+     12.36,
+     "START WITH A TREE"
+    ],
+    [
+     13.29,
+     "NFPA, 2020 TO 2024"
+    ]
+   ],
+   "y": 1300
+  },
+  {
+   "type": "step",
+   "start": 14.0,
+   "end": 19.07,
+   "n": 1,
+   "text": "Water it every day",
+   "from": "right",
+   "y": 340
+  },
+  {
+   "type": "tag",
+   "start": 15.74,
+   "end": 19.07,
+   "text": "3 FEET FROM HEAT",
+   "color": "orange",
+   "x": 540,
+   "y": 1700,
+   "rot": -3
+  },
+  {
+   "type": "step",
+   "start": 19.07,
+   "end": 23.07,
+   "n": 2,
+   "text": "Toss frayed lights",
+   "from": "left",
+   "y": 1230
+  },
+  {
+   "type": "tag",
+   "start": 20.71,
+   "end": 23.07,
+   "text": "OFF AT BEDTIME",
+   "color": "yellow",
+   "x": 560,
+   "y": 1700,
+   "rot": -4
+  },
+  {
+   "type": "step",
+   "start": 23.07,
+   "end": 28.29,
+   "n": 3,
+   "text": "Video every room",
+   "from": "right",
+   "y": 1230
+  },
+  {
+   "type": "tag",
+   "start": 23.71,
+   "end": 26.03,
+   "text": "ROOMS + GIFTS",
+   "color": "yellow",
+   "x": 560,
+   "y": 1700,
+   "rot": -3
+  },
+  {
+   "type": "tag",
+   "start": 26.03,
+   "end": 28.29,
+   "text": "PERSONAL PROPERTY LIMIT",
+   "color": "teal",
+   "x": 540,
+   "y": 1700,
+   "rot": -3
+  },
+  {
+   "type": "tag",
+   "start": 28.29,
+   "end": 29.46,
+   "text": "AFTER A FIRE",
+   "color": "orange",
+   "x": 560,
+   "y": 1700,
+   "rot": -3
+  },
+  {
+   "type": "check",
+   "start": 29.46,
+   "end": 31.86,
+   "text": "INSURER FIRST",
+   "y": 1300
+  },
+  {
+   "type": "catchphrase",
+   "start": 31.86,
+   "end": 35.0,
+   "verb": "FIGURE IT OUT",
+   "y": 1300
+  }
+ ],
+ "uploads": {
+  "video_url": "https://cdn.revid.ai/uploads/api/4JOD0vqFpw1oiwjCIcku/1796314205831-b55lyt74-homie-fixes-023-christmas-tree-fire.mp4",
+  "cover_url": "https://cdn.revid.ai/uploads/api/4JOD0vqFpw1oiwjCIcku/1796314206435-nxbjv9ag-homie-fixes-023-cover.jpg"
+ },
+ "review_ts": "1796314228.287039",
+ "credits": {
+  "before": 1501,
+  "after": 1403,
+  "used": 98
+ }
+}

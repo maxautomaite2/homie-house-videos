@@ -554,17 +554,21 @@
    "verb": "FIGURE IT OUT",
    "scheduled_for": "2026-12-03",
    "gag": "Homie 'waters' a crunchy tree with eggnog and plugs six light strands into one outlet, the tree goes up in a flash",
-   "stat": "About 160 home fires a year start with a Christmas tree (NFPA)",
+   "stat": "About 143 home fires a year start with a Christmas tree (NFPA, 2020 to 2024 average)",
    "fix": [
     "Water the tree every day and keep it at least 3 feet from heaters, candles and the fireplace",
     "Toss lights with frayed cords and turn them off when you leave or go to bed",
     "Take photos or video of every room and the gifts now and check your policy's personal property limit; after any fire, call your insurer before you throw anything out"
    ],
-   "status": "approved",
+   "status": "in_review",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
-   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production",
-   "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30"
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-03: NFPA's latest figure is 143 a year (2020 to 2024), replacing 'about 160' (source: UMD Fire Protection Engineering, citing NFPA). Produced 2026-12-03 and posted for review; publish at the next window after an approve in the review thread",
+   "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30",
+   "episode": "episodes/023-christmas-tree-fire",
+   "episode_number": 23,
+   "review_ts": "1796314228.287039",
+   "revid_content_id": "DdVxyGSZ1ZSA6r83cMUg"
   },
   {
    "number": 27,
