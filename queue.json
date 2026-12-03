@@ -47,7 +47,7 @@
    "number": 4,
    "title": "Frozen Pipes",
    "verb": "HANDLE IT",
-   "status": "in_review",
+   "status": "posted",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
    "gag": "On the first freezing night Homie wraps the outdoor pipe in his own scarf and cranks the heat to 90, the pipe bursts into a geyser in the basement",
@@ -57,7 +57,7 @@
     "On freezing nights open the cabinets under sinks on outside walls and let those faucets drip",
     "Frozen pipe? Open the faucet and warm it with a hair dryer or hot towels, never an open flame; if it bursts, shut off the water, photograph everything and call your insurer"
    ],
-   "note": "Replaced on 2026-11-12 by vertical topics (Max); re-propose only as one of the max 2 fix-it slots; Re-proposed from backlog. Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-01 (University of Illinois Extension; Maine EMA page would not load). Produced 2026-12-01 and posted for review; publish at the next window after an approve in the review thread; Aaron approved in the review thread 2026-12-01 11:05am ET. Held on 2026-12-01: Instagram needs reconnecting in Revid and episode 20 is first in line (one episode per day). Publish at the first window on a day after episode 20 is posted. Hold note posted in the review thread 2026-12-01, do not repeat it; 2026-12-02: episode 20 posted today, so this one publishes at the first window on 2026-12-03",
+   "note": "Replaced on 2026-11-12 by vertical topics (Max); re-propose only as one of the max 2 fix-it slots; Re-proposed from backlog. Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-01 (University of Illinois Extension; Maine EMA page would not load). Produced 2026-12-01 and posted for review; publish at the next window after an approve in the review thread; Aaron approved in the review thread 2026-12-01 11:05am ET. Held on 2026-12-01: Instagram needs reconnecting in Revid and episode 20 is first in line (one episode per day). Publish at the first window on a day after episode 20 is posted. Hold note posted in the review thread 2026-12-01, do not repeat it; 2026-12-02: episode 20 posted today, so this one publishes at the first window on 2026-12-03; 2026-12-03 1:33pm ET run: published to Instagram, TikTok and YouTube Shorts at 1:36pm ET (Revid content 65d199a5-0ab6-44e7-af26-ed46f5b9cc90, YouTube https://www.youtube.com/watch?v=rhcqyr0A7gg). Posted reply sent in the review thread",
    "vertical": "fix-it",
    "scheduled_for": "2026-12-01",
    "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30",
@@ -65,7 +65,12 @@
    "episode_number": 21,
    "review_ts": "1796140910.197889",
    "revid_content_id": "mAwwQsGjjjMNSo5Xm076",
-   "publish_not_before": "2026-12-03"
+   "publish_not_before": "2026-12-03",
+   "posted_at": "2026-12-03T13:36:00-05:00",
+   "publish_content_id": "65d199a5-0ab6-44e7-af26-ed46f5b9cc90",
+   "instagram_post_id": "18232525027327279",
+   "youtube_url": "https://www.youtube.com/watch?v=rhcqyr0A7gg",
+   "tiktok_post_id": "7715148162968734997"
   },
   {
    "number": 5,
@@ -539,7 +544,7 @@
    "status": "in_review",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
-   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-02 (DOE Energy Saver, Which Water Heater Is Right for You: storage water heaters last 10-15 years). Produced 2026-12-02 and posted for review; publish at the next window after an approve in the review thread; Aaron approved in the review thread 2026-12-02 11:06am ET. Held (one episode per day, behind episodes 20 and 21): publish at the first window on or after 2026-12-04, after episode 21 is posted. Hold note posted in the review thread 2026-12-02, do not repeat it",
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-02 (DOE Energy Saver, Which Water Heater Is Right for You: storage water heaters last 10-15 years). Produced 2026-12-02 and posted for review; publish at the next window after an approve in the review thread; Aaron approved in the review thread 2026-12-02 11:06am ET. Held (one episode per day, behind episodes 20 and 21): publish at the first window on or after 2026-12-04, after episode 21 is posted. Hold note posted in the review thread 2026-12-02, do not repeat it; 2026-12-03: episode 21 posted today, so this one publishes at the first window on 2026-12-04",
    "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30",
    "episode": "episodes/022-water-heater",
    "episode_number": 22,
@@ -563,12 +568,13 @@
    "status": "in_review",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
-   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-03: NFPA's latest figure is 143 a year (2020 to 2024), replacing 'about 160' (source: UMD Fire Protection Engineering, citing NFPA). Produced 2026-12-03 and posted for review; publish at the next window after an approve in the review thread",
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-03: NFPA's latest figure is 143 a year (2020 to 2024), replacing 'about 160' (source: UMD Fire Protection Engineering, citing NFPA). Produced 2026-12-03 and posted for review; publish at the next window after an approve in the review thread; Aaron approved in the review thread 2026-12-03 11:33am ET. Held (one episode per day, behind episodes 21 and 22): publish at the first window on or after 2026-12-05, after episode 22 is posted. Hold note posted in the review thread 2026-12-03, do not repeat it",
    "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30",
    "episode": "episodes/023-christmas-tree-fire",
    "episode_number": 23,
    "review_ts": "1796314228.287039",
-   "revid_content_id": "DdVxyGSZ1ZSA6r83cMUg"
+   "revid_content_id": "DdVxyGSZ1ZSA6r83cMUg",
+   "publish_not_before": "2026-12-05"
   },
   {
    "number": 27,
