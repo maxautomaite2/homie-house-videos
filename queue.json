@@ -541,16 +541,21 @@
     "Find the age on the label and read your home warranty or manufacturer warranty for what is covered and the service fee",
     "Leaking at the base? Shut off its water and power or gas and book a licensed plumber, repair vs replace in writing"
    ],
-   "status": "in_review",
+   "status": "posted",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
-   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-02 (DOE Energy Saver, Which Water Heater Is Right for You: storage water heaters last 10-15 years). Produced 2026-12-02 and posted for review; publish at the next window after an approve in the review thread; Aaron approved in the review thread 2026-12-02 11:06am ET. Held (one episode per day, behind episodes 20 and 21): publish at the first window on or after 2026-12-04, after episode 21 is posted. Hold note posted in the review thread 2026-12-02, do not repeat it; 2026-12-03: episode 21 posted today, so this one publishes at the first window on 2026-12-04",
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-02 (DOE Energy Saver, Which Water Heater Is Right for You: storage water heaters last 10-15 years). Produced 2026-12-02 and posted for review; publish at the next window after an approve in the review thread; Aaron approved in the review thread 2026-12-02 11:06am ET. Held (one episode per day, behind episodes 20 and 21): publish at the first window on or after 2026-12-04, after episode 21 is posted. Hold note posted in the review thread 2026-12-02, do not repeat it; 2026-12-03: episode 21 posted today, so this one publishes at the first window on 2026-12-04; 2026-12-04 1:33pm ET run: published to Instagram, TikTok and YouTube Shorts at 1:36pm ET (Revid content e81544d9-5a68-41a3-8428-305c0c8dfa6a, YouTube https://www.youtube.com/watch?v=VjUY2Sug6m4). Posted reply sent in the review thread",
    "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30",
    "episode": "episodes/022-water-heater",
    "episode_number": 22,
    "review_ts": "1796227485.187479",
    "revid_content_id": "d0teUDRVsfCk68VU3JIv",
-   "publish_not_before": "2026-12-04"
+   "publish_not_before": "2026-12-04",
+   "posted_at": "2026-12-04T13:36:00-05:00",
+   "publish_content_id": "e81544d9-5a68-41a3-8428-305c0c8dfa6a",
+   "instagram_post_id": "18081474917602289",
+   "youtube_url": "https://www.youtube.com/watch?v=VjUY2Sug6m4",
+   "tiktok_post_id": "7715519194678267188"
   },
   {
    "number": 26,
@@ -568,7 +573,7 @@
    "status": "in_review",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
-   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-03: NFPA's latest figure is 143 a year (2020 to 2024), replacing 'about 160' (source: UMD Fire Protection Engineering, citing NFPA). Produced 2026-12-03 and posted for review; publish at the next window after an approve in the review thread; Aaron approved in the review thread 2026-12-03 11:33am ET. Held (one episode per day, behind episodes 21 and 22): publish at the first window on or after 2026-12-05, after episode 22 is posted. Hold note posted in the review thread 2026-12-03, do not repeat it",
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-03: NFPA's latest figure is 143 a year (2020 to 2024), replacing 'about 160' (source: UMD Fire Protection Engineering, citing NFPA). Produced 2026-12-03 and posted for review; publish at the next window after an approve in the review thread; Aaron approved in the review thread 2026-12-03 11:33am ET. Held (one episode per day, behind episodes 21 and 22): publish at the first window on or after 2026-12-05, after episode 22 is posted. Hold note posted in the review thread 2026-12-03, do not repeat it; 2026-12-04: episode 22 posted today, so this one publishes at the first window on 2026-12-05",
    "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30",
    "episode": "episodes/023-christmas-tree-fire",
    "episode_number": 23,
@@ -592,10 +597,11 @@
    "status": "in_review",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
-   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production",
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; Aaron approved in the review thread 2026-12-04 11:20am ET. Held (one episode per day, behind episodes 22 and 23): publish at the first window on or after 2026-12-06, after episode 23 is posted. Hold note posted in the review thread 2026-12-04, do not repeat it",
    "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30",
    "episode": "episodes/024-we-buy-houses",
-   "review_ts": "1796400363.888259"
+   "review_ts": "1796400363.888259",
+   "publish_not_before": "2026-12-06"
   },
   {
    "number": 28,
