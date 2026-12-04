@@ -583,17 +583,19 @@
    "verb": "SELL IT",
    "scheduled_for": "2026-12-04",
    "gag": "Homie gets a handwritten cash offer in the mailbox and signs it on a napkin on the spot, the napkin blows away along with half his equity",
-   "stat": "Real estate fraud cost Americans about $145 million in one year (FBI IC3 2023 report)",
+   "stat": "Americans lost more than $275 million to real estate fraud in 2025 (FBI IC3 2025 report, via NAR)",
    "fix": [
     "Get every offer in writing with the price, fees and closing costs spelled out",
     "Compare what you actually keep: that cash offer vs an agent's listing estimate after repairs, commissions and months of payments",
     "Use a title company or real estate attorney you pick yourself and never send money to a buyer"
    ],
-   "status": "approved",
+   "status": "in_review",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
    "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production",
-   "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30"
+   "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30",
+   "episode": "episodes/024-we-buy-houses",
+   "review_ts": "1796400363.888259"
   },
   {
    "number": 28,

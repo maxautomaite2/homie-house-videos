@@ -1,0 +1,539 @@
+{
+  "number": 24,
+  "concept_number": 27,
+  "slug": "homie-fixes-024-we-buy-houses",
+  "series_label": "HOMIE FIXES #24",
+  "topic": "The 'We Buy Houses' letter: cash offer vs listing",
+  "vertical": "selling a house (cash offer vs listing)",
+  "catchphrase_verb": "SELL IT",
+  "caption": "Americans lost over $275 million to real estate fraud in 2025. Never sign the napkin.",
+  "hashtags": [
+    "#sellmyhouse",
+    "#cashoffer",
+    "#realestatescams",
+    "#homeowner"
+  ],
+  "status": "in_review",
+  "revid_audio_project": "b7Wu9OfDzeRQuQu65FlS",
+  "set": "https://cdn.revid.ai/ai-gen/P0bWRF-Qj.jpg",
+  "sources": [
+    "https://www.nar.realtor/magazine/real-estate-news/online-real-estate-fraud-climbed-to-275m-in-2025-fbi-says (NAR, Apr 13 2026, citing the FBI IC3 2025 report: more than $275 million lost to real estate fraud from at least 12,368 victims in 2025, up from $173 million in 2024)",
+    "https://ic3.gov/annualreport/reports/2023_ic3report.pdf (FBI IC3 2023 report, the concept's original figure: about $145 million in 2023)"
+  ],
+  "stills_media": {
+    "s1.jpg": "https://cdn.revid.ai/ai-gen/G92ZtaGLP.jpg",
+    "s2.jpg": "https://cdn.revid.ai/ai-gen/QdwpEue-Z.jpg",
+    "s3.jpg": "https://cdn.revid.ai/ai-gen/cspZRBPT7.jpg",
+    "s4.jpg": "https://cdn.revid.ai/ai-gen/ahJOe6thXJ.jpg",
+    "s5.jpg": "https://cdn.revid.ai/ai-gen/TTKA92_hv.jpg",
+    "s6.jpg": "https://cdn.revid.ai/ai-gen/s_Y8BsKAV.jpg",
+    "s7.jpg": "https://cdn.revid.ai/ai-gen/mjoeX9PHo.jpg",
+    "s8.jpg": "https://cdn.revid.ai/ai-gen/lTekLo8vD.jpg"
+  },
+  "stills_note": "Front yard set (set.jpg, from sets.md). 8 stills, all passed QC on the first try. Concept stat ($145M, 2023) updated to the FBI IC3's latest figure, more than $275M in 2025.",
+  "script": "Ooh, a handwritten letter! We buy houses. Cash. Fast!\n\nFast? I love fast! I'll sign right here on this napkin.\n\nDone! Wait. No, no, no! Come back, equity!\n\nAmericans lost more than two hundred seventy-five million dollars to real estate fraud in twenty twenty-five, says the FBI.\n\nOne. Get every offer in writing, with the price, fees and closing costs spelled out.\n\nTwo. Compare what you'd actually keep: the cash offer versus listing, after repairs and commissions.\n\nThree. Close with a title company or attorney you pick yourself. Never send money to a buyer.\n\nNow that's a signature I can keep!\n\nIf Homie can sell it, so can you.",
+  "audio_note": "Revid voice render was 44.2 s of voice. audio.m4a = voice+music sped up 1.22x with ffmpeg atempo (pitch kept), faded out after the catchphrase; caption times divided by 1.22",
+  "audio_end": 36.947,
+  "end_card": {
+    "seconds": 2.2,
+    "line1": "SAVE THIS.",
+    "line2": "YOUR HOUSE IS NEXT.",
+    "handle": "@homiethehouseguy"
+  },
+  "captions_stop": 34.43,
+  "cover": {
+    "still": "s3.jpg",
+    "zoom": 1.0,
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "shift_down": 360,
+    "lines": [
+      "CASH OFFER LETTER?",
+      "DON'T SIGN THIS."
+    ]
+  },
+  "shots": [
+    {
+      "still": "s1.jpg",
+      "start": 0.0,
+      "end": 4.39,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        0.4,
+        0.45
+      ]
+    },
+    {
+      "still": "s2.jpg",
+      "start": 4.39,
+      "end": 7.97,
+      "zoom": [
+        1.25,
+        1.32
+      ],
+      "focus": [
+        0.62,
+        0.45
+      ]
+    },
+    {
+      "still": "s3.jpg",
+      "start": 7.97,
+      "end": 11.16,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "still": "s4.jpg",
+      "start": 11.16,
+      "end": 17.18,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        0.45,
+        0.45
+      ]
+    },
+    {
+      "still": "s5.jpg",
+      "start": 17.18,
+      "end": 22.16,
+      "zoom": [
+        1.0,
+        1.07
+      ],
+      "focus": [
+        0.35,
+        0.5
+      ]
+    },
+    {
+      "still": "s6.jpg",
+      "start": 22.16,
+      "end": 27.51,
+      "zoom": [
+        1.0,
+        1.07
+      ],
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "still": "s7.jpg",
+      "start": 27.51,
+      "end": 32.46,
+      "zoom": [
+        1.0,
+        1.07
+      ],
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "still": "s8.jpg",
+      "start": 32.46,
+      "end": 39.147,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        0.45,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0.0,
+      "Ooh"
+    ],
+    [
+      0.66,
+      "a handwritten letter"
+    ],
+    [
+      2.03,
+      "We buy houses"
+    ],
+    [
+      3.08,
+      "Cash"
+    ],
+    [
+      3.67,
+      "Fast"
+    ],
+    [
+      4.39,
+      "Fast"
+    ],
+    [
+      5.05,
+      "I love fast"
+    ],
+    [
+      6.13,
+      "I'll sign right"
+    ],
+    [
+      6.75,
+      "here on this napkin"
+    ],
+    [
+      7.97,
+      "Done"
+    ],
+    [
+      8.52,
+      "Wait"
+    ],
+    [
+      8.89,
+      "No"
+    ],
+    [
+      8.98,
+      "no"
+    ],
+    [
+      9.11,
+      "no"
+    ],
+    [
+      9.54,
+      "Come back"
+    ],
+    [
+      10.0,
+      "equity"
+    ],
+    [
+      11.16,
+      "Americans lost more"
+    ],
+    [
+      11.77,
+      "than two hundred"
+    ],
+    [
+      12.52,
+      "seventy-five million"
+    ],
+    [
+      13.61,
+      "dollars to real"
+    ],
+    [
+      14.23,
+      "estate fraud in"
+    ],
+    [
+      14.98,
+      "twenty twenty-five"
+    ],
+    [
+      15.89,
+      "says the FBI"
+    ],
+    [
+      17.18,
+      "One"
+    ],
+    [
+      17.8,
+      "Get every offer"
+    ],
+    [
+      18.56,
+      "in writing"
+    ],
+    [
+      19.25,
+      "with the price"
+    ],
+    [
+      19.93,
+      "fees and closing"
+    ],
+    [
+      20.85,
+      "costs spelled out"
+    ],
+    [
+      22.16,
+      "Two"
+    ],
+    [
+      22.62,
+      "Compare what you'd"
+    ],
+    [
+      23.34,
+      "actually keep: the"
+    ],
+    [
+      24.46,
+      "cash offer versus"
+    ],
+    [
+      25.25,
+      "listing"
+    ],
+    [
+      25.84,
+      "after repairs and"
+    ],
+    [
+      26.56,
+      "commissions"
+    ],
+    [
+      27.51,
+      "Three"
+    ],
+    [
+      28.07,
+      "Close with a title"
+    ],
+    [
+      28.72,
+      "company or attorney"
+    ],
+    [
+      29.7,
+      "you pick yourself"
+    ],
+    [
+      30.89,
+      "Never send money"
+    ],
+    [
+      31.67,
+      "to a buyer"
+    ],
+    [
+      32.46,
+      "Now that's a signature"
+    ],
+    [
+      33.64,
+      "I can keep"
+    ],
+    [
+      34.43,
+      "If Homie can sell"
+    ],
+    [
+      35.15,
+      "it"
+    ],
+    [
+      35.54,
+      "so can you"
+    ]
+  ],
+  "overlays": [
+    {
+      "type": "hook",
+      "start": 0.2,
+      "end": 4.39,
+      "lines": [
+        "CASH OFFER LETTER?",
+        "DON'T DO THIS."
+      ],
+      "y": 1250
+    },
+    {
+      "type": "tag",
+      "start": 3.08,
+      "end": 3.67,
+      "text": "CASH!",
+      "color": "yellow",
+      "x": 560,
+      "y": 1700,
+      "rot": -4
+    },
+    {
+      "type": "tag",
+      "start": 3.67,
+      "end": 4.39,
+      "text": "FAST!",
+      "color": "orange",
+      "x": 560,
+      "y": 1700,
+      "rot": 3
+    },
+    {
+      "type": "tag",
+      "start": 6.13,
+      "end": 7.97,
+      "text": "NAPKIN CONTRACT",
+      "color": "yellow",
+      "x": 540,
+      "y": 1700,
+      "rot": -3
+    },
+    {
+      "type": "impact",
+      "at": 8.52,
+      "dur": 1.2,
+      "text": "WHOOSH!",
+      "x": 760,
+      "y": 560
+    },
+    {
+      "type": "tag",
+      "start": 9.54,
+      "end": 11.16,
+      "text": "BYE, EQUITY",
+      "color": "red",
+      "x": 560,
+      "y": 1700,
+      "rot": -4
+    },
+    {
+      "type": "counter",
+      "start": 11.16,
+      "end": 17.18,
+      "value": 275,
+      "prefix": "$",
+      "suffix": "M",
+      "color": "red",
+      "icon": "coin",
+      "count_secs": 1.2,
+      "labels": [
+        [
+          11.16,
+          "REAL ESTATE FRAUD"
+        ],
+        [
+          14.98,
+          "IN 2025"
+        ],
+        [
+          15.89,
+          "FBI IC3 REPORT"
+        ]
+      ],
+      "y": 1250
+    },
+    {
+      "type": "step",
+      "start": 17.18,
+      "end": 22.16,
+      "n": 1,
+      "text": "Get it in writing",
+      "from": "right",
+      "y": 340
+    },
+    {
+      "type": "tag",
+      "start": 19.25,
+      "end": 22.16,
+      "text": "PRICE + FEES + CLOSING COSTS",
+      "color": "teal",
+      "x": 540,
+      "y": 1700,
+      "rot": -3
+    },
+    {
+      "type": "step",
+      "start": 22.16,
+      "end": 27.51,
+      "n": 2,
+      "text": "Compare what you keep",
+      "from": "left",
+      "y": 340
+    },
+    {
+      "type": "tag",
+      "start": 24.46,
+      "end": 25.84,
+      "text": "CASH VS LISTING",
+      "color": "orange",
+      "x": 540,
+      "y": 1700,
+      "rot": -3
+    },
+    {
+      "type": "tag",
+      "start": 25.84,
+      "end": 27.51,
+      "text": "AFTER REPAIRS + COMMISSIONS",
+      "color": "yellow",
+      "x": 540,
+      "y": 1700,
+      "rot": 3
+    },
+    {
+      "type": "step",
+      "start": 27.51,
+      "end": 32.46,
+      "n": 3,
+      "text": "Pick your own closer",
+      "from": "right",
+      "y": 340
+    },
+    {
+      "type": "tag",
+      "start": 28.07,
+      "end": 30.89,
+      "text": "TITLE CO. OR ATTORNEY",
+      "color": "teal",
+      "x": 540,
+      "y": 1700,
+      "rot": -3
+    },
+    {
+      "type": "stamp",
+      "start": 30.89,
+      "end": 32.46,
+      "text": "NEVER PAY A BUYER",
+      "color": "red",
+      "y": 1200,
+      "rot": -6
+    },
+    {
+      "type": "check",
+      "start": 32.46,
+      "end": 34.43,
+      "text": "SIGNED SMART",
+      "y": 1250
+    },
+    {
+      "type": "catchphrase",
+      "start": 34.43,
+      "end": 36.947,
+      "verb": "SELL IT",
+      "y": 1250
+    }
+  ],
+  "uploads": {
+    "video_url": "https://cdn.revid.ai/uploads/api/4JOD0vqFpw1oiwjCIcku/1796400339082-5royt6x6-homie-fixes-024-we-buy-houses.mp4",
+    "cover_url": "https://cdn.revid.ai/uploads/api/4JOD0vqFpw1oiwjCIcku/1796400340069-34d4uhvy-homie-fixes-024-cover.jpg"
+  },
+  "review_ts": "1796400363.888259",
+  "credits": {
+    "before": 1403,
+    "after": 1321,
+    "used": 82
+  }
+}
