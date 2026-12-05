@@ -1,0 +1,513 @@
+{
+  "number": 25,
+  "concept_number": 28,
+  "slug": "homie-fixes-025-solar-sale",
+  "series_label": "HOMIE FIXES #25",
+  "topic": "Selling a house with solar panels",
+  "vertical": "solar exit",
+  "catchphrase_verb": "GET OUT OF IT",
+  "caption": "Hidden dealer fees can add 30% or more to a solar loan. A tarp won't hide it.",
+  "hashtags": [
+    "#solarpanels",
+    "#sellmyhouse",
+    "#solarloan",
+    "#homeowner"
+  ],
+  "status": "in_review",
+  "revid_audio_project": "FMDG1Rm8XybMmkEM3k4D",
+  "set": "https://cdn.revid.ai/ai-gen/P0bWRF-Qj.jpg",
+  "sources": [
+    "https://www.consumerfinance.gov/about-us/newsroom/cfpb-report-finds-lenders-cramming-markup-fees-and-confusing-terms-into-solar-energy-loans (CFPB, Aug 7 2024: these \"dealer fees\" often increase the loan cost by 30% or more above the cash price of a solar project)",
+    "https://www.consumerfinance.gov/data-research/research-reports/issue-spotlight-solar-financing/ (CFPB Issue Spotlight: Solar Financing, 2024: hidden fees typically 10 to 30 percent of the cash price, can exceed 50 percent; selling before payoff means the buyer assumes the loan if the lender allows it, or the seller pays it off)"
+  ],
+  "stills_media": {
+    "s1.jpg": "https://cdn.revid.ai/ai-gen/DkCJ9ZeAUU.jpg",
+    "s2.jpg": "https://cdn.revid.ai/ai-gen/yIo8kTDqy.jpg",
+    "s3.jpg": "https://cdn.revid.ai/ai-gen/d4t7MZ3eA.jpg",
+    "s4.jpg": "https://cdn.revid.ai/ai-gen/yv4EAMdDT.jpg",
+    "s5.jpg": "https://cdn.revid.ai/ai-gen/KVabBi1HA.jpg",
+    "s6.jpg": "https://cdn.revid.ai/ai-gen/FGjUEdRhb.jpg",
+    "s7.jpg": "https://cdn.revid.ai/ai-gen/TPX57wU5A.jpg",
+    "s8.jpg": "https://cdn.revid.ai/ai-gen/Cj5qBpTyn.jpg"
+  },
+  "stills_note": "Front yard set (set.jpg, from sets.md). 8 stills; s5 regenerated once because the first try had the word CONTRACT printed on the paper. All others passed QC on the first try.",
+  "script": "Love the house? Great! Oh, and you'd take over my solar payment.\n\nWait, come back! I'll just hide the panels under this tarp.\n\nWhoa! Slippery! Look out below!\n\nThe CFPB found hidden dealer fees often add thirty percent or more to a solar loan.\n\nOne. Find your contract. Is it a loan, a lease or a power purchase agreement?\n\nTwo. Ask the solar company in writing for the payoff amount and the rules for a buyer to take it over.\n\nThree. Have a licensed attorney review the contract before you list or sign anything.\n\nSee? No tarp needed!\n\nIf Homie can get out of it, so can you.",
+  "audio_note": "Revid voice render was 41.1 s of voice. audio.m4a = voice+music sped up 1.22x with ffmpeg atempo (pitch kept), faded out after the catchphrase; caption times divided by 1.22",
+  "audio_end": 34.576,
+  "end_card": {
+    "seconds": 2.2,
+    "line1": "SAVE THIS.",
+    "line2": "YOUR HOUSE IS NEXT.",
+    "handle": "@homiethehouseguy"
+  },
+  "captions_stop": 31.61,
+  "cover": {
+    "still": "s3.jpg",
+    "zoom": 1.0,
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "shift_down": 360,
+    "lines": [
+      "SELLING WITH SOLAR?",
+      "DON'T HIDE IT."
+    ]
+  },
+  "shots": [
+    {
+      "still": "s1.jpg",
+      "start": 0.0,
+      "end": 3.74,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        0.35,
+        0.45
+      ]
+    },
+    {
+      "still": "s2.jpg",
+      "start": 3.74,
+      "end": 7.02,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "focus": [
+        0.35,
+        0.3
+      ]
+    },
+    {
+      "still": "s3.jpg",
+      "start": 7.02,
+      "end": 9.75,
+      "zoom": [
+        1.0,
+        1.1
+      ],
+      "focus": [
+        0.35,
+        0.5
+      ]
+    },
+    {
+      "still": "s4.jpg",
+      "start": 9.75,
+      "end": 14.82,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        0.4,
+        0.45
+      ]
+    },
+    {
+      "still": "s5.jpg",
+      "start": 14.82,
+      "end": 19.74,
+      "zoom": [
+        1.0,
+        1.07
+      ],
+      "focus": [
+        0.35,
+        0.5
+      ]
+    },
+    {
+      "still": "s6.jpg",
+      "start": 19.74,
+      "end": 25.28,
+      "zoom": [
+        1.0,
+        1.07
+      ],
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "still": "s7.jpg",
+      "start": 25.28,
+      "end": 30.1,
+      "zoom": [
+        1.0,
+        1.07
+      ],
+      "focus": [
+        0.35,
+        0.5
+      ]
+    },
+    {
+      "still": "s8.jpg",
+      "start": 30.1,
+      "end": 36.776,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        0.4,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0.0,
+      "Love the house"
+    ],
+    [
+      0.92,
+      "Great"
+    ],
+    [
+      1.57,
+      "Oh"
+    ],
+    [
+      1.97,
+      "and you'd take over"
+    ],
+    [
+      2.79,
+      "my solar payment"
+    ],
+    [
+      3.74,
+      "Wait"
+    ],
+    [
+      4.2,
+      "come back"
+    ],
+    [
+      5.02,
+      "I'll just hide the"
+    ],
+    [
+      5.8,
+      "panels under this"
+    ],
+    [
+      6.39,
+      "tarp"
+    ],
+    [
+      7.02,
+      "Whoa"
+    ],
+    [
+      7.61,
+      "Slippery"
+    ],
+    [
+      8.39,
+      "Look out below"
+    ],
+    [
+      9.75,
+      "The CFPB found hidden"
+    ],
+    [
+      11.15,
+      "dealer fees often"
+    ],
+    [
+      12.13,
+      "add thirty percent"
+    ],
+    [
+      13.08,
+      "or more to a solar"
+    ],
+    [
+      14.03,
+      "loan"
+    ],
+    [
+      14.82,
+      "One"
+    ],
+    [
+      15.44,
+      "Find your contract"
+    ],
+    [
+      16.52,
+      "Is it a loan"
+    ],
+    [
+      17.34,
+      "a lease or a power"
+    ],
+    [
+      18.43,
+      "purchase agreement"
+    ],
+    [
+      19.74,
+      "Two"
+    ],
+    [
+      20.26,
+      "Ask the solar company"
+    ],
+    [
+      21.31,
+      "in writing for the"
+    ],
+    [
+      22.16,
+      "payoff amount and"
+    ],
+    [
+      23.11,
+      "the rules for a"
+    ],
+    [
+      23.8,
+      "buyer to take it"
+    ],
+    [
+      24.59,
+      "over"
+    ],
+    [
+      25.28,
+      "Three"
+    ],
+    [
+      25.77,
+      "Have a licensed"
+    ],
+    [
+      26.43,
+      "attorney review"
+    ],
+    [
+      27.18,
+      "the contract before"
+    ],
+    [
+      28.2,
+      "you list or sign"
+    ],
+    [
+      29.25,
+      "anything"
+    ],
+    [
+      30.1,
+      "See"
+    ],
+    [
+      30.56,
+      "No tarp needed"
+    ],
+    [
+      31.61,
+      "If Homie can get"
+    ],
+    [
+      32.33,
+      "out of it"
+    ],
+    [
+      32.85,
+      "so can you"
+    ]
+  ],
+  "overlays": [
+    {
+      "type": "hook",
+      "start": 0.2,
+      "end": 3.74,
+      "lines": [
+        "SELLING WITH SOLAR?",
+        "DON'T DO THIS."
+      ],
+      "y": 1250
+    },
+    {
+      "type": "tag",
+      "start": 2.79,
+      "end": 3.74,
+      "text": "SOLAR PAYMENT?!",
+      "color": "yellow",
+      "x": 540,
+      "y": 1700,
+      "rot": -4
+    },
+    {
+      "type": "tag",
+      "start": 3.74,
+      "end": 5.02,
+      "text": "BUYER: GONE",
+      "color": "red",
+      "x": 560,
+      "y": 1700,
+      "rot": 3
+    },
+    {
+      "type": "tag",
+      "start": 5.02,
+      "end": 7.02,
+      "text": "OPERATION TARP",
+      "color": "orange",
+      "x": 540,
+      "y": 1700,
+      "rot": -3
+    },
+    {
+      "type": "impact",
+      "at": 7.02,
+      "dur": 1.2,
+      "text": "FWUMP!",
+      "x": 760,
+      "y": 560
+    },
+    {
+      "type": "tag",
+      "start": 8.39,
+      "end": 9.75,
+      "text": "LOOK OUT BELOW",
+      "color": "red",
+      "x": 560,
+      "y": 1700,
+      "rot": -4
+    },
+    {
+      "type": "counter",
+      "start": 9.75,
+      "end": 14.82,
+      "value": 30,
+      "suffix": "%+",
+      "color": "red",
+      "icon": "coin",
+      "count_secs": 1.2,
+      "labels": [
+        [
+          9.75,
+          "HIDDEN DEALER FEES"
+        ],
+        [
+          12.13,
+          "ADDED TO A SOLAR LOAN"
+        ],
+        [
+          13.08,
+          "CFPB REPORT, 2024"
+        ]
+      ],
+      "y": 1250
+    },
+    {
+      "type": "step",
+      "start": 14.82,
+      "end": 19.74,
+      "n": 1,
+      "text": "Find your contract",
+      "from": "right",
+      "y": 340
+    },
+    {
+      "type": "tag",
+      "start": 16.52,
+      "end": 19.74,
+      "text": "LOAN? LEASE? PPA?",
+      "color": "teal",
+      "x": 540,
+      "y": 1700,
+      "rot": -3
+    },
+    {
+      "type": "step",
+      "start": 19.74,
+      "end": 25.28,
+      "n": 2,
+      "text": "Ask in writing",
+      "from": "left",
+      "y": 340
+    },
+    {
+      "type": "tag",
+      "start": 22.16,
+      "end": 23.11,
+      "text": "PAYOFF AMOUNT",
+      "color": "yellow",
+      "x": 540,
+      "y": 1700,
+      "rot": -3
+    },
+    {
+      "type": "tag",
+      "start": 23.11,
+      "end": 25.28,
+      "text": "TRANSFER RULES FOR A BUYER",
+      "color": "orange",
+      "x": 540,
+      "y": 1700,
+      "rot": 3
+    },
+    {
+      "type": "step",
+      "start": 25.28,
+      "end": 30.1,
+      "n": 3,
+      "text": "Get it reviewed",
+      "from": "right",
+      "y": 340
+    },
+    {
+      "type": "tag",
+      "start": 25.77,
+      "end": 28.2,
+      "text": "LICENSED ATTORNEY",
+      "color": "teal",
+      "x": 540,
+      "y": 1700,
+      "rot": -3
+    },
+    {
+      "type": "stamp",
+      "start": 28.2,
+      "end": 30.1,
+      "text": "BEFORE YOU LIST",
+      "color": "red",
+      "y": 1200,
+      "rot": -6
+    },
+    {
+      "type": "check",
+      "start": 30.1,
+      "end": 31.61,
+      "text": "NO TARP NEEDED",
+      "y": 1250
+    },
+    {
+      "type": "catchphrase",
+      "start": 31.61,
+      "end": 34.576,
+      "verb": "GET OUT OF IT",
+      "y": 1250
+    }
+  ],
+  "uploads": {
+    "video_url": "https://cdn.revid.ai/uploads/api/4JOD0vqFpw1oiwjCIcku/1796486450529-4f9rkh0z-homie-fixes-025-solar-sale.mp4",
+    "cover_url": "https://cdn.revid.ai/uploads/api/4JOD0vqFpw1oiwjCIcku/1796486451118-1rpcuqur-homie-fixes-025-cover.jpg"
+  },
+  "credits": {
+    "before": 1321,
+    "after": 1235,
+    "used": 86
+  }
+}
