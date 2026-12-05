@@ -570,16 +570,19 @@
     "Toss lights with frayed cords and turn them off when you leave or go to bed",
     "Take photos or video of every room and the gifts now and check your policy's personal property limit; after any fire, call your insurer before you throw anything out"
    ],
-   "status": "in_review",
+   "status": "posted",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
-   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-03: NFPA's latest figure is 143 a year (2020 to 2024), replacing 'about 160' (source: UMD Fire Protection Engineering, citing NFPA). Produced 2026-12-03 and posted for review; publish at the next window after an approve in the review thread; Aaron approved in the review thread 2026-12-03 11:33am ET. Held (one episode per day, behind episodes 21 and 22): publish at the first window on or after 2026-12-05, after episode 22 is posted. Hold note posted in the review thread 2026-12-03, do not repeat it; 2026-12-04: episode 22 posted today, so this one publishes at the first window on 2026-12-05",
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-03: NFPA's latest figure is 143 a year (2020 to 2024), replacing 'about 160' (source: UMD Fire Protection Engineering, citing NFPA). Produced 2026-12-03 and posted for review; publish at the next window after an approve in the review thread; Aaron approved in the review thread 2026-12-03 11:33am ET. Held (one episode per day, behind episodes 21 and 22): publish at the first window on or after 2026-12-05, after episode 22 is posted. Hold note posted in the review thread 2026-12-03, do not repeat it; 2026-12-04: episode 22 posted today, so this one publishes at the first window on 2026-12-05. Published by the publish-approved run 2026-12-05 1:36pm ET to Instagram, TikTok and YouTube Shorts",
    "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30",
    "episode": "episodes/023-christmas-tree-fire",
    "episode_number": 23,
    "review_ts": "1796314228.287039",
    "revid_content_id": "DdVxyGSZ1ZSA6r83cMUg",
-   "publish_not_before": "2026-12-05"
+   "publish_not_before": "2026-12-05",
+   "publish_content_id": "996b7766-a250-4349-a2dd-625f28f6e2fe",
+   "posted_at": "2026-12-05T13:36:00-05:00",
+   "youtube_url": "https://www.youtube.com/watch?v=JIlEqeeILqM"
   },
   {
    "number": 27,
@@ -597,7 +600,7 @@
    "status": "in_review",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
-   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; Aaron approved in the review thread 2026-12-04 11:20am ET. Held (one episode per day, behind episodes 22 and 23): publish at the first window on or after 2026-12-06, after episode 23 is posted. Hold note posted in the review thread 2026-12-04, do not repeat it",
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; Aaron approved in the review thread 2026-12-04 11:20am ET. Held (one episode per day, behind episodes 22 and 23): publish at the first window on or after 2026-12-06, after episode 23 is posted. Hold note posted in the review thread 2026-12-04, do not repeat it; 2026-12-05: episode 23 posted today, so this one publishes at the first window on 2026-12-06",
    "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30",
    "episode": "episodes/024-we-buy-houses",
    "review_ts": "1796400363.888259",
@@ -619,12 +622,13 @@
    "status": "in_review",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
-   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-05 (CFPB newsroom, Aug 7 2024: dealer fees often increase the loan cost by 30% or more above the cash price). Produced 2026-12-05 and posted for review; publish at the next window after an approve in the review thread (one episode per day: episodes 23 and 24 are ahead of it)",
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-05 (CFPB newsroom, Aug 7 2024: dealer fees often increase the loan cost by 30% or more above the cash price). Produced 2026-12-05 and posted for review; publish at the next window after an approve in the review thread (one episode per day: episodes 23 and 24 are ahead of it); Aaron approved in the review thread 2026-12-05 12:15pm ET. Held (one episode per day, behind episodes 23 and 24): publish at the first window on or after 2026-12-07, after episode 24 is posted. Hold note posted in the review thread 2026-12-05, do not repeat it",
    "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30",
    "episode": "episodes/025-solar-sale",
    "episode_number": 25,
    "review_ts": "1796486473.931739",
-   "revid_content_id": "FMDG1Rm8XybMmkEM3k4D"
+   "revid_content_id": "FMDG1Rm8XybMmkEM3k4D",
+   "publish_not_before": "2026-12-07"
   },
   {
    "number": 29,
