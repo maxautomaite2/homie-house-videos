@@ -1,0 +1,504 @@
+{
+  "number": 26,
+  "concept_number": 29,
+  "slug": "homie-fixes-026-box-at-the-curb",
+  "series_label": "HOMIE FIXES #26",
+  "topic": "The box at the curb",
+  "vertical": "home security",
+  "catchphrase_verb": "HANDLE IT",
+  "caption": "About 6 in 10 burglaries hit homes. Don't put a billboard for your new TV at the curb.",
+  "hashtags": [
+    "#homesecurity",
+    "#holidaysafety",
+    "#burglaryprevention",
+    "#homeowner"
+  ],
+  "status": "in_review",
+  "revid_audio_project": "M12zhGkVMSciiFwIja6D",
+  "set": "https://cdn.revid.ai/ai-gen/wIxg2NTKG.jpg",
+  "sources": [
+    "https://ucr.fbi.gov/crime-in-the-u.s/2019/crime-in-the-u.s.-2019/topic-pages/burglary (FBI Crime in the United States 2019, Burglary: burglaries of residential properties accounted for 62.8 percent of all burglary offenses)"
+  ],
+  "stills_media": {
+    "s1.jpg": "https://cdn.revid.ai/ai-gen/Teaka_a_V.jpg",
+    "s2.jpg": "https://cdn.revid.ai/ai-gen/lZjzCUaNw.jpg",
+    "s3.jpg": "https://cdn.revid.ai/ai-gen/X-f5UJwar.jpg",
+    "s4.jpg": "https://cdn.revid.ai/ai-gen/XhXLMKRWL.jpg",
+    "s5.jpg": "https://cdn.revid.ai/ai-gen/Spp0Q3VyE.jpg",
+    "s6.jpg": "https://cdn.revid.ai/ai-gen/wXFQ1-vbH.jpg",
+    "s7.jpg": "https://cdn.revid.ai/ai-gen/Ux-CA8xTP.jpg",
+    "s8.jpg": "https://cdn.revid.ai/ai-gen/ZJBRuAOWR.jpg"
+  },
+  "stills_note": "New winter front yard set (set.jpg, added to sets.md), made from the summer front yard set. 8 stills, all passed QC on the first try. The sign on the box in s1 is blank in the still; the engine paints NEW 85 INCH TV! on it (shot sign box). The shady figure in s2 is a hooded person, not a second Homie.",
+  "script": "New TV! Homie's showing the whole street. Big box, big bow, right at the curb.\n\nHey, nice notepad, buddy!\n\nWait. Why is he writing down my address?\n\nThe FBI says about six in ten burglaries hit homes, not businesses.\n\nOne. Break down the boxes and put them out inside out on pickup day.\n\nTwo. Keep gifts out of sight of windows, and put lights on timers when you're out.\n\nThree. Lock the doors and the garage, and snap the serial numbers on new electronics for the police and your insurer.\n\nNothing to see here.\n\nIf Homie can handle it, so can you.",
+  "audio_note": "Revid voice render was 38.4 s of voice; audio.m4a is trimmed at 38.9 s and sped up 1.15x with ffmpeg atempo (pitch kept), faded out after the catchphrase; caption times divided by 1.15",
+  "audio_end": 33.83,
+  "end_card": {
+    "seconds": 2.2,
+    "line1": "SAVE THIS.",
+    "line2": "YOUR HOUSE IS NEXT.",
+    "handle": "@homiethehouseguy"
+  },
+  "captions_stop": 31.37,
+  "cover": {
+    "still": "s3.jpg",
+    "zoom": 1.0,
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "shift_down": 360,
+    "lines": [
+      "NEW TV BOX?",
+      "DON'T DO THIS."
+    ]
+  },
+  "shots": [
+    {
+      "still": "s1.jpg",
+      "start": 0,
+      "end": 5.91,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        0.45,
+        0.6
+      ],
+      "sign": {
+        "box": [
+          522,
+          1278,
+          734,
+          1430
+        ],
+        "lines": [
+          "NEW",
+          "85 INCH",
+          "TV!"
+        ]
+      }
+    },
+    {
+      "still": "s2.jpg",
+      "start": 5.91,
+      "end": 7.86,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "still": "s3.jpg",
+      "start": 7.86,
+      "end": 10.63,
+      "zoom": [
+        1.0,
+        1.1
+      ],
+      "focus": [
+        0.45,
+        0.55
+      ]
+    },
+    {
+      "still": "s4.jpg",
+      "start": 10.63,
+      "end": 15.37,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "still": "s5.jpg",
+      "start": 15.37,
+      "end": 19.41,
+      "zoom": [
+        1.0,
+        1.07
+      ],
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "still": "s6.jpg",
+      "start": 19.41,
+      "end": 23.97,
+      "zoom": [
+        1.0,
+        1.07
+      ],
+      "focus": [
+        0.35,
+        0.55
+      ]
+    },
+    {
+      "still": "s7.jpg",
+      "start": 23.97,
+      "end": 30.26,
+      "zoom": [
+        1.0,
+        1.07
+      ],
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "still": "s8.jpg",
+      "start": 30.26,
+      "end": 36.03,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        0.6,
+        0.55
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0.0,
+      "New TV"
+    ],
+    [
+      1.25,
+      "Homie's showing"
+    ],
+    [
+      1.91,
+      "the whole street"
+    ],
+    [
+      3.2,
+      "Big box"
+    ],
+    [
+      4.07,
+      "big bow"
+    ],
+    [
+      4.83,
+      "right at the curb"
+    ],
+    [
+      5.91,
+      "Hey"
+    ],
+    [
+      6.4,
+      "nice notepad"
+    ],
+    [
+      7.13,
+      "buddy"
+    ],
+    [
+      7.86,
+      "Wait"
+    ],
+    [
+      8.49,
+      "Why is he writing"
+    ],
+    [
+      9.18,
+      "down my address"
+    ],
+    [
+      10.63,
+      "The FBI says about"
+    ],
+    [
+      11.93,
+      "six in ten burglaries"
+    ],
+    [
+      13.08,
+      "hit homes"
+    ],
+    [
+      13.91,
+      "not businesses"
+    ],
+    [
+      15.37,
+      "One"
+    ],
+    [
+      15.97,
+      "Break down the boxes"
+    ],
+    [
+      16.83,
+      "and put them out"
+    ],
+    [
+      17.67,
+      "inside out on pickup"
+    ],
+    [
+      18.64,
+      "day"
+    ],
+    [
+      19.41,
+      "Two"
+    ],
+    [
+      19.97,
+      "Keep gifts out of"
+    ],
+    [
+      20.94,
+      "sight of windows"
+    ],
+    [
+      21.7,
+      "and put lights on"
+    ],
+    [
+      22.57,
+      "timers when you're"
+    ],
+    [
+      23.17,
+      "out"
+    ],
+    [
+      23.97,
+      "Three"
+    ],
+    [
+      24.56,
+      "Lock the doors and"
+    ],
+    [
+      25.46,
+      "the garage"
+    ],
+    [
+      26.19,
+      "and snap the serial"
+    ],
+    [
+      27.13,
+      "numbers on new electronics"
+    ],
+    [
+      28.31,
+      "for the police and"
+    ],
+    [
+      29.22,
+      "your insurer"
+    ],
+    [
+      30.26,
+      "Nothing to see here"
+    ],
+    [
+      31.37,
+      "If Homie can handle"
+    ],
+    [
+      32.21,
+      "it"
+    ],
+    [
+      32.63,
+      "so can you"
+    ]
+  ],
+  "overlays": [
+    {
+      "type": "hook",
+      "start": 0.2,
+      "end": 3.2,
+      "lines": [
+        "HOLIDAY TV BOX?",
+        "DON'T DO THIS."
+      ],
+      "y": 560
+    },
+    {
+      "type": "tag",
+      "start": 3.2,
+      "end": 5.91,
+      "text": "FREE AD FOR BURGLARS",
+      "color": "red",
+      "x": 540,
+      "y": 560,
+      "rot": -4
+    },
+    {
+      "type": "tag",
+      "start": 6.4,
+      "end": 7.86,
+      "text": "TAKING NOTES...",
+      "color": "yellow",
+      "x": 760,
+      "y": 620,
+      "rot": 4
+    },
+    {
+      "type": "impact",
+      "at": 7.86,
+      "dur": 1.2,
+      "text": "GULP!",
+      "x": 800,
+      "y": 520
+    },
+    {
+      "type": "tag",
+      "start": 8.49,
+      "end": 10.63,
+      "text": "HE'S CASING THE HOUSE",
+      "color": "red",
+      "x": 540,
+      "y": 1700,
+      "rot": -3
+    },
+    {
+      "type": "counter",
+      "start": 10.63,
+      "end": 15.37,
+      "value": 6,
+      "suffix": " IN 10",
+      "color": "red",
+      "count_secs": 1.0,
+      "labels": [
+        [
+          10.63,
+          "BURGLARIES"
+        ],
+        [
+          13.08,
+          "HIT HOMES"
+        ],
+        [
+          13.91,
+          "NOT BUSINESSES (FBI)"
+        ]
+      ],
+      "y": 1250
+    },
+    {
+      "type": "step",
+      "start": 15.37,
+      "end": 19.41,
+      "n": 1,
+      "text": "Break down the boxes",
+      "from": "right",
+      "y": 340
+    },
+    {
+      "type": "tag",
+      "start": 17.67,
+      "end": 19.41,
+      "text": "INSIDE OUT ON PICKUP DAY",
+      "color": "teal",
+      "x": 540,
+      "y": 1700,
+      "rot": -3
+    },
+    {
+      "type": "step",
+      "start": 19.41,
+      "end": 23.97,
+      "n": 2,
+      "text": "Hide gifts, use timers",
+      "from": "left",
+      "y": 340
+    },
+    {
+      "type": "tag",
+      "start": 19.97,
+      "end": 21.7,
+      "text": "NOT IN THE WINDOW",
+      "color": "orange",
+      "x": 540,
+      "y": 1700,
+      "rot": 3
+    },
+    {
+      "type": "tag",
+      "start": 21.7,
+      "end": 23.97,
+      "text": "LIGHTS ON TIMERS",
+      "color": "yellow",
+      "x": 540,
+      "y": 1700,
+      "rot": -3
+    },
+    {
+      "type": "step",
+      "start": 23.97,
+      "end": 30.26,
+      "n": 3,
+      "text": "Lock up, log serials",
+      "from": "right",
+      "y": 340
+    },
+    {
+      "type": "tag",
+      "start": 24.56,
+      "end": 26.19,
+      "text": "DOORS + GARAGE",
+      "color": "teal",
+      "x": 540,
+      "y": 1700,
+      "rot": -3
+    },
+    {
+      "type": "tag",
+      "start": 26.19,
+      "end": 30.26,
+      "text": "PHOTO THE SERIAL NUMBERS",
+      "color": "orange",
+      "x": 540,
+      "y": 1700,
+      "rot": 3
+    },
+    {
+      "type": "check",
+      "start": 30.26,
+      "end": 31.37,
+      "text": "ALL CLEAR",
+      "y": 1720
+    },
+    {
+      "type": "catchphrase",
+      "start": 31.37,
+      "end": 33.83,
+      "verb": "HANDLE IT",
+      "y": 1250
+    }
+  ],
+  "uploads": {
+    "video_url": "https://cdn.revid.ai/uploads/api/4JOD0vqFpw1oiwjCIcku/1796573165896-91mdz27b-homie-fixes-026-box-at-the-curb.mp4",
+    "cover_url": "https://cdn.revid.ai/uploads/api/4JOD0vqFpw1oiwjCIcku/1796573170537-d9sxeg0y-homie-fixes-026-cover.jpg"
+  },
+  "review_ts": "1796573192.400289",
+  "credits": {
+    "before": 1235,
+    "after": 1149,
+    "used": 86
+  }
+}

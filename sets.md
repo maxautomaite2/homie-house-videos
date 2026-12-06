@@ -14,3 +14,4 @@ Wide reference still per location. Use as reference image 1 for every shot there
 - dining room after a holiday dinner (long table with cream tablecloth, oak sideboard, family photo, plaid valance window): https://cdn.revid.ai/ai-gen/-6LsTCG6M.jpg
 - side wall of the same one-story house in winter (snow on roof, ice ridge and icicles on the gutter, ladder, snowy lawn): https://cdn.revid.ai/ai-gen/2n8fbRdp1.jpg
 - living room at Christmas (same living room with a decorated tree in the left corner by the window, red tree skirt, gifts, wall outlet): https://cdn.revid.ai/ai-gen/MaFxL4FzT.jpg
+- front yard in winter (same house, light snow, wreath on the door, gray trash bin and blue recycling bin at the curb): https://cdn.revid.ai/ai-gen/wIxg2NTKG.jpg
