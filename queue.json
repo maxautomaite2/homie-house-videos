@@ -1,5 +1,5 @@
 {
- "next_number": 30,
+ "next_number": 37,
  "concepts": [
   {
    "number": 1,
@@ -656,6 +656,132 @@
    "review_ts": "1796573192.400289",
    "revid_content_id": "M12zhGkVMSciiFwIja6D",
    "publish_not_before": "2026-12-08"
+  },
+  {
+   "number": 30,
+   "title": "Holiday Party Slip: Is It Covered?",
+   "vertical": "home insurance",
+   "verb": "FIGURE IT OUT",
+   "scheduled_for": "2026-12-08",
+   "gag": "Before the party Homie 'de-ices' the front steps with a garden hose, it freezes into a rink and the first guest skates into the bushes",
+   "stat": "Falls send about 8 million people to the ER every year (National Floor Safety Institute)",
+   "fix": [
+    "Clear the steps and walks, put down salt or sand and turn on the outdoor lights before guests arrive",
+    "Look up your policy's personal liability limit and medical payments coverage",
+    "If someone gets hurt, help them first, then write down what happened, take photos and call your insurer"
+   ],
+   "status": "proposed",
+   "slack_channel": "C0CGK7SHV0S",
+   "slack_thread_ts": "1796645114.180779",
+   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production"
+  },
+  {
+   "number": 31,
+   "title": "Dishwasher Quits Before the Holiday Dinner",
+   "vertical": "home warranty",
+   "verb": "FIGURE IT OUT",
+   "scheduled_for": "2026-12-09",
+   "gag": "The dishwasher dies mid cycle with a mountain of holiday dishes, Homie refills it with regular dish soap and a wall of foam buries the kitchen",
+   "stat": "A dishwasher lasts about 9 years on average (NAHB)",
+   "fix": [
+    "Check the easy stuff: door latched, outlet or breaker tripped (reset only), filter in the bottom cleaned out",
+    "Find its age on the label and read your home warranty or manufacturer warranty for what is covered and the service fee",
+    "Leaking? Turn off the water valve under the sink and the power, then book a pro and get repair vs replace in writing"
+   ],
+   "status": "proposed",
+   "slack_channel": "C0CGK7SHV0S",
+   "slack_thread_ts": "1796645114.180779",
+   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production"
+  },
+  {
+   "number": 32,
+   "title": "Downspout vs the Foundation",
+   "vertical": "gutters",
+   "verb": "HANDLE IT",
+   "scheduled_for": "2026-12-10",
+   "gag": "During the first big thaw Homie aims the downspout at the house 'to water the bushes', the basement window turns into a fountain",
+   "stat": "1 inch of rain on a 1,000 sq ft roof sends about 600 gallons through your gutters (USGS)",
+   "fix": [
+    "During the next rain or thaw, walk outside and see where every downspout dumps",
+    "Add extensions so the water lands at least 4 to 6 feet from the house",
+    "Clear clogs from the ground with a gutter wand, and if the gutters are icy or high, call a pro instead of climbing"
+   ],
+   "status": "proposed",
+   "slack_channel": "C0CGK7SHV0S",
+   "slack_thread_ts": "1796645114.180779",
+   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production"
+  },
+  {
+   "number": 33,
+   "title": "The Free Holiday Getaway Pitch",
+   "vertical": "timeshare exit",
+   "verb": "GET OUT OF IT",
+   "scheduled_for": "2026-12-11",
+   "gag": "Homie goes to a '90 minute' talk for a free cruise and walks out 6 hours later in a captain's hat, holding a 40 page contract",
+   "stat": "The average timeshare sells for about $24,000 (ARDA)",
+   "fix": [
+    "Find the cancellation window in the contract right away, many states give only a few days",
+    "Cancel in writing exactly the way the contract says, by certified mail, and keep copies",
+    "Have the contract reviewed by a licensed attorney before you sign anything else or pay anyone to get you out"
+   ],
+   "status": "proposed",
+   "slack_channel": "C0CGK7SHV0S",
+   "slack_thread_ts": "1796645114.180779",
+   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production"
+  },
+  {
+   "number": 34,
+   "title": "The Key Under the Mat",
+   "vertical": "home security",
+   "verb": "HANDLE IT",
+   "scheduled_for": "2026-12-12",
+   "gag": "Before his holiday trip Homie hides the spare key under the mat for the house sitter and adds a giant 'KEY HERE' arrow sign, a shady figure gives a thumbs up",
+   "stat": "More than 1 in 3 burglaries need no forced entry at all (FBI)",
+   "fix": [
+    "Give the spare key to a neighbor you trust or use a lockbox",
+    "Lock every door and window, garage included, even for a quick trip",
+    "Put lights on timers, pause the mail and post trip photos after you get home"
+   ],
+   "status": "proposed",
+   "slack_channel": "C0CGK7SHV0S",
+   "slack_thread_ts": "1796645114.180779",
+   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production"
+  },
+  {
+   "number": 35,
+   "title": "Selling Over the Holidays",
+   "vertical": "selling a house (cash offer vs listing)",
+   "verb": "SELL IT",
+   "scheduled_for": "2026-12-13",
+   "gag": "Homie stages the house for a winter showing with 40 inflatable Santas, the buyers cannot find the front door",
+   "stat": "Existing-home sales fell 8.4% from December to January this year (NAR)",
+   "fix": [
+    "Get a written listing estimate with the price, commission and how long similar homes are sitting in your area",
+    "Get at least one written cash offer and compare what you actually keep after repairs, fees and months of payments",
+    "Write down your must-haves (closing date, move out date, repairs you will not do) and get them in the contract"
+   ],
+   "status": "proposed",
+   "slack_channel": "C0CGK7SHV0S",
+   "slack_thread_ts": "1796645114.180779",
+   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production"
+  },
+  {
+   "number": 36,
+   "title": "Space Heater Too Close",
+   "vertical": "fix-it",
+   "verb": "HANDLE IT",
+   "scheduled_for": "2026-12-14",
+   "gag": "Homie tucks the space heater under his desk with a blanket over it 'to keep the heat in' and plugs it into a power strip, the curtains start to smoke",
+   "stat": "Space heaters are involved in about 4 in 5 home heating fire deaths (NFPA)",
+   "fix": [
+    "Keep it at least 3 feet from anything that can burn",
+    "Plug it straight into a wall outlet, never an extension cord or power strip",
+    "Turn it off when you leave the room or go to bed, and test your smoke alarms; after any fire, call your insurer before you throw anything out"
+   ],
+   "status": "proposed",
+   "slack_channel": "C0CGK7SHV0S",
+   "slack_thread_ts": "1796645114.180779",
+   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production (leads into home insurance)"
   }
  ]
 }
