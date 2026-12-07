@@ -1,0 +1,522 @@
+{
+  "number": 27,
+  "concept_number": 30,
+  "slug": "homie-fixes-027-holiday-party-slip",
+  "series_label": "HOMIE FIXES #27",
+  "topic": "Holiday party slip: is it covered?",
+  "vertical": "home insurance",
+  "catchphrase_verb": "FIGURE IT OUT",
+  "caption": "Over 10 million people hit the ER for falls in one year. Don't turn your steps into a rink.",
+  "hashtags": [
+    "#homeinsurance",
+    "#holidayparty",
+    "#wintersafety",
+    "#homeowner"
+  ],
+  "status": "in_review",
+  "revid_audio_project": "TuCfygUEjELdBFMfzMlS",
+  "set": "https://cdn.revid.ai/ai-gen/O7OZwTgK1.jpg",
+  "sources": [
+    "https://injuryfacts.nsc.org/all-injuries/deaths-by-demographics/top-10-preventable-injuries/data-details/ (National Safety Council Injury Facts, Top 10 Preventable Injuries: falls were the leading cause of nonfatal preventable injuries treated in hospital emergency departments in 2024; more than 10.0 million people were treated in an emergency department for fall-related injuries in 2024)"
+  ],
+  "stat_note": "Concept stat was 'about 8 million ER visits a year (National Floor Safety Institute)', an older figure. Replaced with the current NSC figure: more than 10 million in 2024.",
+  "stills_media": {
+    "s1.jpg": "https://cdn.revid.ai/ai-gen/DrEz4OKQw.jpg",
+    "s2.jpg": "https://cdn.revid.ai/ai-gen/1QmEcMINc.jpg",
+    "s3.jpg": "https://cdn.revid.ai/ai-gen/4Z25i92wo.jpg",
+    "s4.jpg": "https://cdn.revid.ai/ai-gen/lhcafTMJ2.jpg",
+    "s5.jpg": "https://cdn.revid.ai/ai-gen/1jd98cRY_.jpg",
+    "s6.jpg": "https://cdn.revid.ai/ai-gen/KffY56cc5.jpg",
+    "s7.jpg": "https://cdn.revid.ai/ai-gen/7MGhtvOMN.jpg",
+    "s8.jpg": "https://cdn.revid.ai/ai-gen/Z1mhVvjjg.jpg"
+  },
+  "stills_note": "New winter front porch set (set.jpg, added to sets.md), made from the autumn front porch set. 8 stills, all passed QC on the first try. In s3 the fallen guest is only a pair of legs sticking out of the bush, not a second Homie. The papers in s6 show only squiggle lines.",
+  "script": "Party tonight! Homie's melting the ice on the steps. With the garden hose.\n\nTa-da! Nice and... shiny?\n\nHi, Uncle Frank! Watch your... step.\n\nThe National Safety Council says more than ten million people were treated in the ER for falls in one year.\n\nOne. Before guests come, clear the steps, put down salt or sand, and turn on the porch light.\n\nTwo. Look up your policy's liability limit and medical payments coverage.\n\nThree. If someone gets hurt, help them first. Then write down what happened, take photos and call your insurer.\n\nSafe steps. Happy guests.\n\nIf Homie can figure it out, so can you.",
+  "audio_note": "Revid voice render was 42.2 s of voice; audio.m4a is trimmed at 42.7 s and sped up 1.2x with ffmpeg atempo (pitch kept), faded out after the catchphrase; caption times divided by 1.2",
+  "audio_end": 35.58,
+  "end_card": {
+    "seconds": 2.2,
+    "line1": "SAVE THIS.",
+    "line2": "YOUR HOUSE IS NEXT.",
+    "handle": "@homiethehouseguy"
+  },
+  "captions_stop": 33.07,
+  "cover": {
+    "still": "s3.jpg",
+    "zoom": 1.0,
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "shift_down": 360,
+    "lines": [
+      "ICY PARTY STEPS?",
+      "DON'T DO THIS."
+    ]
+  },
+  "shots": [
+    {
+      "still": "s1.jpg",
+      "start": 0,
+      "end": 4.33,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "still": "s2.jpg",
+      "start": 4.33,
+      "end": 9.03,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "focus": [
+        0.45,
+        0.5
+      ]
+    },
+    {
+      "still": "s3.jpg",
+      "start": 9.03,
+      "end": 12.13,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "still": "s4.jpg",
+      "start": 12.13,
+      "end": 15.67,
+      "zoom": [
+        1.0,
+        1.07
+      ],
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "still": "s5.jpg",
+      "start": 15.67,
+      "end": 21.07,
+      "zoom": [
+        1.0,
+        1.07
+      ],
+      "focus": [
+        0.45,
+        0.55
+      ]
+    },
+    {
+      "still": "s6.jpg",
+      "start": 21.07,
+      "end": 25.07,
+      "zoom": [
+        1.0,
+        1.07
+      ],
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "still": "s7.jpg",
+      "start": 25.07,
+      "end": 31.33,
+      "zoom": [
+        1.0,
+        1.07
+      ],
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "still": "s8.jpg",
+      "start": 31.33,
+      "end": 37.78,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        0.55,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0.0,
+      "Party tonight"
+    ],
+    [
+      1.07,
+      "Homie's melting"
+    ],
+    [
+      1.77,
+      "the ice on the steps"
+    ],
+    [
+      3.0,
+      "With the garden"
+    ],
+    [
+      3.67,
+      "hose"
+    ],
+    [
+      4.33,
+      "Ta-da"
+    ],
+    [
+      5.27,
+      "Nice and..."
+    ],
+    [
+      6.33,
+      "shiny"
+    ],
+    [
+      7.13,
+      "Hi"
+    ],
+    [
+      7.33,
+      "Uncle Frank"
+    ],
+    [
+      8.13,
+      "Watch your..."
+    ],
+    [
+      9.03,
+      "step"
+    ],
+    [
+      9.72,
+      "The National Safety"
+    ],
+    [
+      10.53,
+      "Council says more"
+    ],
+    [
+      11.37,
+      "than ten million"
+    ],
+    [
+      12.13,
+      "people were treated"
+    ],
+    [
+      12.93,
+      "in the ER for falls"
+    ],
+    [
+      14.13,
+      "in one year"
+    ],
+    [
+      15.67,
+      "One"
+    ],
+    [
+      16.27,
+      "Before guests come"
+    ],
+    [
+      17.33,
+      "clear the steps"
+    ],
+    [
+      18.13,
+      "put down salt or"
+    ],
+    [
+      19.13,
+      "sand"
+    ],
+    [
+      19.47,
+      "and turn on the"
+    ],
+    [
+      20.0,
+      "porch light"
+    ],
+    [
+      21.07,
+      "Two"
+    ],
+    [
+      21.6,
+      "Look up your policy's"
+    ],
+    [
+      22.47,
+      "liability limit"
+    ],
+    [
+      23.33,
+      "and medical payments"
+    ],
+    [
+      24.4,
+      "coverage"
+    ],
+    [
+      25.07,
+      "Three"
+    ],
+    [
+      25.53,
+      "If someone gets"
+    ],
+    [
+      26.17,
+      "hurt"
+    ],
+    [
+      26.67,
+      "help them first"
+    ],
+    [
+      27.8,
+      "Then write down"
+    ],
+    [
+      28.53,
+      "what happened"
+    ],
+    [
+      29.27,
+      "take photos and"
+    ],
+    [
+      30.13,
+      "call your insurer"
+    ],
+    [
+      31.33,
+      "Safe steps"
+    ],
+    [
+      32.2,
+      "Happy guests"
+    ],
+    [
+      33.07,
+      "If Homie can figure"
+    ],
+    [
+      33.8,
+      "it out"
+    ],
+    [
+      34.47,
+      "so can you"
+    ]
+  ],
+  "overlays": [
+    {
+      "type": "hook",
+      "start": 0.2,
+      "end": 3.0,
+      "lines": [
+        "ICY PARTY STEPS?",
+        "DON'T DO THIS."
+      ],
+      "y": 420
+    },
+    {
+      "type": "tag",
+      "start": 3.0,
+      "end": 4.33,
+      "text": "IT'S 20 DEGREES OUT",
+      "color": "red",
+      "x": 540,
+      "y": 1700,
+      "rot": -4
+    },
+    {
+      "type": "tag",
+      "start": 5.27,
+      "end": 9.03,
+      "text": "INSTANT ICE RINK",
+      "color": "yellow",
+      "x": 540,
+      "y": 1700,
+      "rot": 3
+    },
+    {
+      "type": "impact",
+      "at": 9.03,
+      "dur": 1.2,
+      "text": "WHOOPS!",
+      "x": 800,
+      "y": 560
+    },
+    {
+      "type": "counter",
+      "start": 9.72,
+      "end": 15.67,
+      "value": 10,
+      "suffix": "M+",
+      "color": "red",
+      "count_secs": 1.0,
+      "labels": [
+        [
+          9.72,
+          "PEOPLE IN THE ER"
+        ],
+        [
+          12.93,
+          "FOR FALLS"
+        ],
+        [
+          14.13,
+          "IN ONE YEAR (NSC)"
+        ]
+      ],
+      "y": 1250
+    },
+    {
+      "type": "step",
+      "start": 15.67,
+      "end": 21.07,
+      "n": 1,
+      "text": "Clear, salt, light up",
+      "from": "right",
+      "y": 340
+    },
+    {
+      "type": "tag",
+      "start": 18.13,
+      "end": 19.47,
+      "text": "SALT OR SAND",
+      "color": "teal",
+      "x": 540,
+      "y": 1700,
+      "rot": -3
+    },
+    {
+      "type": "tag",
+      "start": 19.47,
+      "end": 21.07,
+      "text": "PORCH LIGHT ON",
+      "color": "yellow",
+      "x": 540,
+      "y": 1700,
+      "rot": 3
+    },
+    {
+      "type": "step",
+      "start": 21.07,
+      "end": 25.07,
+      "n": 2,
+      "text": "Check your policy",
+      "from": "left",
+      "y": 340
+    },
+    {
+      "type": "tag",
+      "start": 22.47,
+      "end": 23.33,
+      "text": "LIABILITY LIMIT",
+      "color": "orange",
+      "x": 540,
+      "y": 1700,
+      "rot": -3
+    },
+    {
+      "type": "tag",
+      "start": 23.33,
+      "end": 25.07,
+      "text": "MEDICAL PAYMENTS",
+      "color": "teal",
+      "x": 540,
+      "y": 1700,
+      "rot": 3
+    },
+    {
+      "type": "step",
+      "start": 25.07,
+      "end": 31.33,
+      "n": 3,
+      "text": "Help, document, call",
+      "from": "right",
+      "y": 340
+    },
+    {
+      "type": "tag",
+      "start": 25.53,
+      "end": 27.8,
+      "text": "HELP THEM FIRST",
+      "color": "red",
+      "x": 540,
+      "y": 1700,
+      "rot": -3
+    },
+    {
+      "type": "tag",
+      "start": 27.8,
+      "end": 30.13,
+      "text": "NOTES + PHOTOS",
+      "color": "orange",
+      "x": 540,
+      "y": 1700,
+      "rot": 3
+    },
+    {
+      "type": "tag",
+      "start": 30.13,
+      "end": 31.33,
+      "text": "CALL YOUR INSURER",
+      "color": "teal",
+      "x": 540,
+      "y": 1700,
+      "rot": -3
+    },
+    {
+      "type": "check",
+      "start": 31.33,
+      "end": 33.07,
+      "text": "SAFE STEPS",
+      "y": 1720
+    },
+    {
+      "type": "catchphrase",
+      "start": 33.07,
+      "end": 35.58,
+      "verb": "FIGURE IT OUT",
+      "y": 1250
+    }
+  ],
+  "uploads": {
+    "video_url": "https://cdn.revid.ai/uploads/api/4JOD0vqFpw1oiwjCIcku/1796659519215-zk598hdk-homie-fixes-027-holiday-party-slip.mp4",
+    "cover_url": "https://cdn.revid.ai/uploads/api/4JOD0vqFpw1oiwjCIcku/1796659519900-wws6nb98-homie-fixes-027-cover.jpg"
+  },
+  "review_ts": "1796659552.786279",
+  "credits": {
+    "before": 347,
+    "after": 261,
+    "used": 86
+  }
+}

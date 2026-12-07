@@ -670,10 +670,16 @@
     "Look up your policy's personal liability limit and medical payments coverage",
     "If someone gets hurt, help them first, then write down what happened, take photos and call your insurer"
    ],
-   "status": "proposed",
+   "status": "in_review",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796645114.180779",
-   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production"
+   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production; stat fact-checked 2026-12-07: NFSI 8 million is an old figure, script uses National Safety Council Injury Facts, more than 10.0 million treated in an ER for falls in 2024. Produced 2026-12-07 (no concept dated today, oldest approved one taken) and posted for review; publish at the next window after an approve in the review thread (one episode per day: episodes 25 and 26 are ahead of it, so not before 2026-12-09)",
+   "approved_by": "Aaron, Slack reply 'approve' on 2026-12-07",
+   "episode": "episodes/027-holiday-party-slip",
+   "episode_number": 27,
+   "review_ts": "1796659552.786279",
+   "revid_content_id": "TuCfygUEjELdBFMfzMlS",
+   "publish_not_before": "2026-12-09"
   },
   {
    "number": 31,
@@ -688,10 +694,11 @@
     "Find its age on the label and read your home warranty or manufacturer warranty for what is covered and the service fee",
     "Leaking? Turn off the water valve under the sink and the power, then book a pro and get repair vs replace in writing"
    ],
-   "status": "proposed",
+   "status": "approved",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796645114.180779",
-   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production"
+   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production",
+   "approved_by": "Aaron, Slack reply 'approve' on 2026-12-07"
   },
   {
    "number": 32,
@@ -706,10 +713,11 @@
     "Add extensions so the water lands at least 4 to 6 feet from the house",
     "Clear clogs from the ground with a gutter wand, and if the gutters are icy or high, call a pro instead of climbing"
    ],
-   "status": "proposed",
+   "status": "approved",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796645114.180779",
-   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production"
+   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production",
+   "approved_by": "Aaron, Slack reply 'approve' on 2026-12-07"
   },
   {
    "number": 33,
@@ -724,10 +732,11 @@
     "Cancel in writing exactly the way the contract says, by certified mail, and keep copies",
     "Have the contract reviewed by a licensed attorney before you sign anything else or pay anyone to get you out"
    ],
-   "status": "proposed",
+   "status": "approved",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796645114.180779",
-   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production"
+   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production",
+   "approved_by": "Aaron, Slack reply 'approve' on 2026-12-07"
   },
   {
    "number": 34,
@@ -742,10 +751,11 @@
     "Lock every door and window, garage included, even for a quick trip",
     "Put lights on timers, pause the mail and post trip photos after you get home"
    ],
-   "status": "proposed",
+   "status": "approved",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796645114.180779",
-   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production"
+   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production",
+   "approved_by": "Aaron, Slack reply 'approve' on 2026-12-07"
   },
   {
    "number": 35,
@@ -760,10 +770,11 @@
     "Get at least one written cash offer and compare what you actually keep after repairs, fees and months of payments",
     "Write down your must-haves (closing date, move out date, repairs you will not do) and get them in the contract"
    ],
-   "status": "proposed",
+   "status": "approved",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796645114.180779",
-   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production"
+   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production",
+   "approved_by": "Aaron, Slack reply 'approve' on 2026-12-07"
   },
   {
    "number": 36,
@@ -778,10 +789,11 @@
     "Plug it straight into a wall outlet, never an extension cord or power strip",
     "Turn it off when you leave the room or go to bed, and test your smoke alarms; after any fire, call your insurer before you throw anything out"
    ],
-   "status": "proposed",
+   "status": "approved",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796645114.180779",
-   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production (leads into home insurance)"
+   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production (leads into home insurance)",
+   "approved_by": "Aaron, Slack reply 'approve' on 2026-12-07"
   }
  ]
 }
