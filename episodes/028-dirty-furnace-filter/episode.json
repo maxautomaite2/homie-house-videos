@@ -1,0 +1,585 @@
+{
+ "number": 28,
+ "concept_number": 6,
+ "slug": "homie-fixes-028-dirty-furnace-filter",
+ "series_label": "HOMIE FIXES #28",
+ "topic": "Dirty furnace filter",
+ "vertical": "fix-it",
+ "catchphrase_verb": "SAVE",
+ "caption": "Check your furnace filter every month and change it at least every 3 months. Stacking two is not the fix.",
+ "hashtags": [
+  "#homeownertips",
+  "#furnacefilter",
+  "#hvacmaintenance",
+  "#homeowner"
+ ],
+ "status": "in_review",
+ "revid_audio_project": "zSuwW89npKdnfYS6UUAS",
+ "set": "https://cdn.revid.ai/ai-gen/o_xoi8IW5.jpg",
+ "sources": [
+  "https://www.energystar.gov/saveathome/heating-cooling (ENERGY STAR, Heat & Cool Efficiently: 'Check your filter every month, especially during heavy use months (winter and summer).' 'At a minimum, change the filter every 3 months.' 'A dirty filter will slow down air flow and make the system work harder to keep you warm or cool', wasting energy)",
+  "https://www.energystar.gov/heatingtips (ENERGY STAR heating tips: check your furnace's air filter once a month; at a minimum, clean or replace it every three months)"
+ ],
+ "stills_media": {
+  "s1.jpg": "https://cdn.revid.ai/ai-gen/eKFPEgzCe.jpg",
+  "s2.jpg": "https://cdn.revid.ai/ai-gen/TZ7-G5SA5.jpg",
+  "s3.jpg": "https://cdn.revid.ai/ai-gen/PuJbc92fY.jpg",
+  "s4.jpg": "https://cdn.revid.ai/ai-gen/UleCpMFW-.jpg",
+  "s5.jpg": "https://cdn.revid.ai/ai-gen/BXSQcvuOK.jpg",
+  "s6.jpg": "https://cdn.revid.ai/ai-gen/1nYeyQHXI.jpg",
+  "s7.jpg": "https://cdn.revid.ai/ai-gen/i_51ZFg-d.jpg",
+  "s8.jpg": "https://cdn.revid.ai/ai-gen/JUuo-QO4S.jpg"
+ },
+ "stills_note": "Basement utility room set (same as episode 14). 8 stills, all passed QC on the first try. The arrow on the new filter in s6 points into the furnace; the receipt in s7 shows only squiggle lines.",
+ "script": "Brrr! The house is freezing. If one filter is good... two is better!\n\nCome on... squeeze in there!\n\nThe furnace is wheezing... and... POOF!\n\nAck! Dust bunnies!\n\nENERGY STAR says check your filter every month, and change it at least every three months. A dirty filter slows the airflow and makes the system work harder.\n\nOne. Turn the furnace off at the thermostat.\n\nTwo. Slide out the old filter and match the size printed on the edge.\n\nThree. Slide in one new filter, arrow pointing toward the furnace. Write the date on it and keep the receipt. Many home warranties ask for proof of maintenance.\n\nWarm house. Less wasted energy.\n\nIf Homie can save, so can you.",
+ "audio_note": "Revid voice render was 47.7 s of voice. audio.m4a cuts 'But Homie has a plan.' (2.72 to 4.56 s) and 'Clean filter.' (41.62 to 42.62 s) at quiet gaps (30 ms crossfades), trims at 48.6 s, speeds up 1.25x with ffmpeg atempo (pitch kept) and fades out after the catchphrase; caption times shifted and divided by 1.25",
+ "audio_end": 36.57,
+ "end_card": {
+  "seconds": 2.2,
+  "line1": "SAVE THIS.",
+  "line2": "YOUR HOUSE IS NEXT.",
+  "handle": "@homiethehouseguy"
+ },
+ "captions_stop": 33.97,
+ "cover": {
+  "still": "s3.jpg",
+  "zoom": 1.0,
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "shift_down": 400,
+  "lines": [
+   "HOUSE FREEZING?",
+   "DON'T DO THIS."
+  ]
+ },
+ "shots": [
+  {
+   "still": "s1.jpg",
+   "start": 0.0,
+   "end": 4.65,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.4,
+    0.45
+   ]
+  },
+  {
+   "still": "s2.jpg",
+   "start": 4.65,
+   "end": 6.22,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "still": "s2.jpg",
+   "start": 6.22,
+   "end": 8.17,
+   "zoom": [
+    1.08,
+    1.16
+   ],
+   "focus": [
+    0.55,
+    0.55
+   ]
+  },
+  {
+   "still": "s3.jpg",
+   "start": 8.17,
+   "end": 10.28,
+   "zoom": [
+    1.04,
+    1.1
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "still": "s1.jpg",
+   "start": 10.28,
+   "end": 14.63,
+   "zoom": [
+    1.06,
+    1.12
+   ],
+   "focus": [
+    0.4,
+    0.45
+   ]
+  },
+  {
+   "still": "s3.jpg",
+   "start": 14.63,
+   "end": 18.09,
+   "zoom": [
+    1.1,
+    1.16
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "still": "s4.jpg",
+   "start": 18.09,
+   "end": 20.58,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "still": "s5.jpg",
+   "start": 20.58,
+   "end": 24.2,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.4,
+    0.45
+   ]
+  },
+  {
+   "still": "s6.jpg",
+   "start": 24.2,
+   "end": 27.72,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.45,
+    0.6
+   ]
+  },
+  {
+   "still": "s7.jpg",
+   "start": 27.72,
+   "end": 31.98,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "still": "s8.jpg",
+   "start": 31.98,
+   "end": 38.77,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.4,
+    0.45
+   ]
+  }
+ ],
+ "captions": [
+  [
+   0.06,
+   "Brrr!"
+  ],
+  [
+   0.77,
+   "The house is freezing"
+  ],
+  [
+   2.22,
+   "If one filter is"
+  ],
+  [
+   3.14,
+   "good..."
+  ],
+  [
+   3.66,
+   "two is better!"
+  ],
+  [
+   4.65,
+   "Come on..."
+  ],
+  [
+   5.32,
+   "squeeze in there!"
+  ],
+  [
+   6.22,
+   "The furnace is wheezing..."
+  ],
+  [
+   7.66,
+   "and..."
+  ],
+  [
+   8.17,
+   "POOF!"
+  ],
+  [
+   8.87,
+   "Ack!"
+  ],
+  [
+   9.29,
+   "Dust bunnies!"
+  ],
+  [
+   10.28,
+   "ENERGY STAR says"
+  ],
+  [
+   11.18,
+   "check your filter"
+  ],
+  [
+   11.94,
+   "every month"
+  ],
+  [
+   12.65,
+   "and change it at"
+  ],
+  [
+   13.29,
+   "least every three"
+  ],
+  [
+   13.99,
+   "months"
+  ],
+  [
+   14.63,
+   "A dirty filter slows"
+  ],
+  [
+   15.72,
+   "the airflow and"
+  ],
+  [
+   16.46,
+   "makes the system"
+  ],
+  [
+   17.1,
+   "work harder"
+  ],
+  [
+   18.09,
+   "One"
+  ],
+  [
+   18.54,
+   "Turn the furnace"
+  ],
+  [
+   19.11,
+   "off at the thermostat"
+  ],
+  [
+   20.58,
+   "Two"
+  ],
+  [
+   21.1,
+   "Slide out the old"
+  ],
+  [
+   21.74,
+   "filter and match"
+  ],
+  [
+   22.5,
+   "the size printed"
+  ],
+  [
+   23.24,
+   "on the edge"
+  ],
+  [
+   24.2,
+   "Three"
+  ],
+  [
+   24.62,
+   "Slide in one new"
+  ],
+  [
+   25.58,
+   "filter"
+  ],
+  [
+   26.15,
+   "arrow pointing toward"
+  ],
+  [
+   26.92,
+   "the furnace"
+  ],
+  [
+   27.72,
+   "Write the date on"
+  ],
+  [
+   28.33,
+   "it and keep the"
+  ],
+  [
+   29.03,
+   "receipt"
+  ],
+  [
+   29.58,
+   "Many home warranties"
+  ],
+  [
+   30.47,
+   "ask for proof of"
+  ],
+  [
+   31.14,
+   "maintenance"
+  ],
+  [
+   31.98,
+   "Warm house"
+  ],
+  [
+   32.72,
+   "Less wasted energy"
+  ],
+  [
+   33.97,
+   "If Homie can save"
+  ],
+  [
+   34.99,
+   "so can you"
+  ]
+ ],
+ "overlays": [
+  {
+   "type": "hook",
+   "start": 0.2,
+   "end": 3.66,
+   "lines": [
+    "HOUSE FREEZING?",
+    "DON'T DO THIS."
+   ],
+   "y": 1300
+  },
+  {
+   "type": "tag",
+   "start": 3.66,
+   "end": 4.65,
+   "text": "DOUBLE FILTER!",
+   "color": "orange",
+   "x": 780,
+   "y": 420,
+   "rot": -5
+  },
+  {
+   "type": "tag",
+   "start": 5.32,
+   "end": 6.22,
+   "text": "SQUEEZE...",
+   "color": "yellow",
+   "x": 790,
+   "y": 420,
+   "rot": 4
+  },
+  {
+   "type": "tag",
+   "start": 6.22,
+   "end": 8.17,
+   "text": "WHEEZE...",
+   "color": "red",
+   "x": 790,
+   "y": 420,
+   "rot": -4
+  },
+  {
+   "type": "impact",
+   "at": 8.17,
+   "dur": 1.2,
+   "text": "POOF!",
+   "x": 780,
+   "y": 1150
+  },
+  {
+   "type": "tag",
+   "start": 9.29,
+   "end": 10.28,
+   "text": "DUST BUNNIES!",
+   "color": "yellow",
+   "x": 540,
+   "y": 1700,
+   "rot": -3
+  },
+  {
+   "type": "counter",
+   "start": 10.38,
+   "end": 14.63,
+   "value": 3,
+   "suffix": " MONTHS",
+   "color": "teal",
+   "count_secs": 0.8,
+   "labels": [
+    [
+     10.38,
+     "ENERGY STAR SAYS"
+    ],
+    [
+     12.65,
+     "CHANGE IT AT LEAST EVERY"
+    ]
+   ],
+   "y": 1230
+  },
+  {
+   "type": "tag",
+   "start": 11.18,
+   "end": 12.65,
+   "text": "CHECK IT EVERY MONTH",
+   "color": "yellow",
+   "x": 540,
+   "y": 1700,
+   "rot": -3
+  },
+  {
+   "type": "tag",
+   "start": 14.63,
+   "end": 16.46,
+   "text": "SLOWS THE AIRFLOW",
+   "color": "orange",
+   "x": 540,
+   "y": 1700,
+   "rot": -3
+  },
+  {
+   "type": "tag",
+   "start": 16.46,
+   "end": 18.09,
+   "text": "FURNACE WORKS HARDER",
+   "color": "red",
+   "x": 540,
+   "y": 1700,
+   "rot": 3
+  },
+  {
+   "type": "step",
+   "start": 18.09,
+   "end": 20.58,
+   "n": 1,
+   "text": "Furnace off",
+   "from": "left",
+   "y": 1230
+  },
+  {
+   "type": "step",
+   "start": 20.58,
+   "end": 24.2,
+   "n": 2,
+   "text": "Match the size",
+   "from": "right",
+   "y": 1230
+  },
+  {
+   "type": "tag",
+   "start": 22.5,
+   "end": 24.2,
+   "text": "SIZE IS ON THE EDGE",
+   "color": "yellow",
+   "x": 540,
+   "y": 1700,
+   "rot": -3
+  },
+  {
+   "type": "step",
+   "start": 24.2,
+   "end": 27.72,
+   "n": 3,
+   "text": "One filter, arrow in",
+   "from": "left",
+   "y": 340
+  },
+  {
+   "type": "tag",
+   "start": 26.15,
+   "end": 27.72,
+   "text": "ARROW TO FURNACE",
+   "color": "yellow",
+   "x": 780,
+   "y": 620,
+   "rot": -4
+  },
+  {
+   "type": "tag",
+   "start": 27.72,
+   "end": 29.58,
+   "text": "DATE IT + RECEIPT",
+   "color": "teal",
+   "x": 540,
+   "y": 1700,
+   "rot": -3
+  },
+  {
+   "type": "tag",
+   "start": 29.58,
+   "end": 31.98,
+   "text": "PROOF FOR YOUR WARRANTY",
+   "color": "orange",
+   "x": 540,
+   "y": 1700,
+   "rot": 3
+  },
+  {
+   "type": "check",
+   "start": 31.98,
+   "end": 33.97,
+   "text": "WARM HOUSE",
+   "y": 1230
+  },
+  {
+   "type": "catchphrase",
+   "start": 33.97,
+   "end": 36.57,
+   "verb": "SAVE",
+   "y": 1300
+  }
+ ],
+ "uploads": {
+  "video_url": "https://cdn.revid.ai/uploads/api/4JOD0vqFpw1oiwjCIcku/1796745863139-b8o9lzk0-homie-fixes-028-dirty-furnace-filter.mp4",
+  "cover_url": "https://cdn.revid.ai/uploads/api/4JOD0vqFpw1oiwjCIcku/1796745866064-l3kmkylq-homie-fixes-028-cover.jpg"
+ },
+ "review_ts": "1796745892.204999",
+ "credits": {
+  "before": 261,
+  "after": 179,
+  "used": 82
+ }
+}
