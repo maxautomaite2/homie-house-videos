@@ -95,7 +95,7 @@
     "Slide out the old filter and match the size printed on the edge",
     "Put the new one in with the arrow pointing toward the furnace, write the date on it, and keep receipts since many home warranties ask for proof of maintenance"
    ],
-   "note": "Replaced on 2026-11-12 by vertical topics (Max); re-propose only as one of the max 2 fix-it slots; Re-proposed from backlog. Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-08: ENERGY STAR Heat & Cool Efficiently page confirms check monthly, change at least every 3 months. Produced 2026-12-08 (no unproduced concept dated today, oldest approved one taken) and posted for review; one episode per day with episodes 26 and 27 ahead, so not before 2026-12-10",
+   "note": "Replaced on 2026-11-12 by vertical topics (Max); re-propose only as one of the max 2 fix-it slots; Re-proposed from backlog. Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-08: ENERGY STAR Heat & Cool Efficiently page confirms check monthly, change at least every 3 months. Produced 2026-12-08 (no unproduced concept dated today, oldest approved one taken) and posted for review; one episode per day with episodes 26 and 27 ahead, so not before 2026-12-10; Aaron approved in the review thread 2026-12-08 11:39am ET. Held (one episode per day, behind episodes 26 and 27): publish at the first window on or after 2026-12-10, after episode 27 is posted. Hold note posted in the review thread 2026-12-08, do not repeat it",
    "vertical": "fix-it",
    "scheduled_for": "2026-12-07",
    "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30",
@@ -654,16 +654,19 @@
     "Keep gifts out of view of windows and put lights on timers when you are out",
     "Lock doors and the garage, and photograph serial numbers of new electronics for police and your insurer"
    ],
-   "status": "in_review",
+   "status": "posted",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796040407.485269",
-   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-06 (FBI CIUS 2019 Burglary: residential properties 62.8 percent of burglary offenses). Produced 2026-12-06 and posted for review; publish at the next window after an approve in the review thread (one episode per day: episodes 24 and 25 are ahead of it, so not before 2026-12-08); Aaron approved in the review thread 2026-12-06 11:43am ET. Held (one episode per day, behind episodes 24 and 25): publish at the first window on or after 2026-12-08, after episode 25 is posted. Hold note posted in the review thread 2026-12-06, do not repeat it; 2026-12-07: episode 25 posted today, so this one publishes at the first window on 2026-12-08",
+   "note": "Weekly concepts posted 2026-11-30; stat to be fact-checked before production; stat fact-checked 2026-12-06 (FBI CIUS 2019 Burglary: residential properties 62.8 percent of burglary offenses). Produced 2026-12-06 and posted for review; publish at the next window after an approve in the review thread (one episode per day: episodes 24 and 25 are ahead of it, so not before 2026-12-08); Aaron approved in the review thread 2026-12-06 11:43am ET. Held (one episode per day, behind episodes 24 and 25): publish at the first window on or after 2026-12-08, after episode 25 is posted. Hold note posted in the review thread 2026-12-06, do not repeat it; 2026-12-07: episode 25 posted today, so this one publishes at the first window on 2026-12-08. Published by the publish-approved run 2026-12-08 1:36pm ET to Instagram, TikTok and YouTube Shorts",
    "approved_by": "Aaron, Slack reply 'approve' on 2026-11-30",
    "episode": "episodes/026-box-at-the-curb",
    "episode_number": 26,
    "review_ts": "1796573192.400289",
    "revid_content_id": "M12zhGkVMSciiFwIja6D",
-   "publish_not_before": "2026-12-08"
+   "publish_not_before": "2026-12-08",
+   "publish_content_id": "8f039c33-b72d-42fd-ab90-bdaae1ebd35b",
+   "posted_at": "2026-12-08T13:36:00-05:00",
+   "youtube_url": "https://www.youtube.com/watch?v=X2ESdjus9mw"
   },
   {
    "number": 30,
@@ -681,7 +684,7 @@
    "status": "in_review",
    "slack_channel": "C0CGK7SHV0S",
    "slack_thread_ts": "1796645114.180779",
-   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production; stat fact-checked 2026-12-07: NFSI 8 million is an old figure, script uses National Safety Council Injury Facts, more than 10.0 million treated in an ER for falls in 2024. Produced 2026-12-07 (no concept dated today, oldest approved one taken) and posted for review; publish at the next window after an approve in the review thread (one episode per day: episodes 25 and 26 are ahead of it, so not before 2026-12-09); Aaron approved in the review thread 2026-12-07 11:23am ET. Held (one episode per day, behind episodes 25 and 26): publish at the first window on or after 2026-12-09, after episode 26 is posted. Hold note posted in the review thread 2026-12-07, do not repeat it",
+   "note": "Weekly concepts posted 2026-12-07; stat to be fact-checked before production; stat fact-checked 2026-12-07: NFSI 8 million is an old figure, script uses National Safety Council Injury Facts, more than 10.0 million treated in an ER for falls in 2024. Produced 2026-12-07 (no concept dated today, oldest approved one taken) and posted for review; publish at the next window after an approve in the review thread (one episode per day: episodes 25 and 26 are ahead of it, so not before 2026-12-09); Aaron approved in the review thread 2026-12-07 11:23am ET. Held (one episode per day, behind episodes 25 and 26): publish at the first window on or after 2026-12-09, after episode 26 is posted. Hold note posted in the review thread 2026-12-07, do not repeat it; 2026-12-08: episode 26 posted today, so this one publishes at the first window on 2026-12-09",
    "approved_by": "Aaron, Slack reply 'approve' on 2026-12-07",
    "episode": "episodes/027-holiday-party-slip",
    "episode_number": 27,
